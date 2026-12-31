@@ -1,0 +1,6 @@
+feature_id,feature_name,category,release_date
+F001,Dashboard,Core,2025-06-01
+F002,Reports,Analytics,2025-07-15
+F003,Collaboration,Productivity,2025-09-01
+F004,Integrations,Connectivity,2025-10-15
+F005,Automation,Productivity,2026-01-15

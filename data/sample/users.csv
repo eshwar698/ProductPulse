@@ -1,0 +1,2001 @@
+user_id,signup_date,country,subscription_plan,acquisition_channel,device_type
+U00001,2026-01-28,Germany,Free,Paid,Mobile
+U00002,2026-10-06,India,Pro,Social,Desktop
+U00003,2026-08-23,United States,Pro,Referral,Desktop
+U00004,2026-06-05,Canada,Free,Referral,Desktop
+U00005,2026-06-03,United States,Free,Social,Desktop
+U00006,2026-11-06,Germany,Free,Referral,Mobile
+U00007,2026-01-27,India,Pro,Paid,Desktop
+U00008,2026-09-08,United States,Pro,Organic,Desktop
+U00009,2026-03-10,United States,Pro,Organic,Mobile
+U00010,2026-01-30,Germany,Free,Referral,Desktop
+U00011,2026-07-07,United States,Free,Organic,Desktop
+U00012,2026-12-19,Australia,Free,Social,Mobile
+U00013,2026-09-22,Germany,Free,Organic,Mobile
+U00014,2026-10-01,Canada,Pro,Paid,Desktop
+U00015,2026-09-15,United States,Free,Organic,Tablet
+U00016,2026-10-10,Canada,Free,Social,Mobile
+U00017,2026-07-02,Singapore,Free,Organic,Mobile
+U00018,2026-02-11,United States,Free,Organic,Desktop
+U00019,2026-10-30,United States,Free,Organic,Mobile
+U00020,2026-06-09,United States,Free,Referral,Mobile
+U00021,2026-06-28,United Kingdom,Pro,Social,Desktop
+U00022,2026-05-11,Canada,Pro,Social,Tablet
+U00023,2026-03-03,India,Pro,Organic,Mobile
+U00024,2026-12-01,India,Free,Referral,Desktop
+U00025,2026-10-09,United States,Free,Organic,Mobile
+U00026,2026-08-19,United States,Free,Referral,Desktop
+U00027,2026-05-23,United States,Free,Referral,Mobile
+U00028,2026-10-24,Australia,Free,Organic,Mobile
+U00029,2026-07-14,India,Free,Referral,Desktop
+U00030,2026-06-07,United Kingdom,Free,Social,Desktop
+U00031,2026-06-09,Germany,Free,Organic,Desktop
+U00032,2026-03-20,United States,Pro,Organic,Mobile
+U00033,2026-01-29,United States,Free,Organic,Desktop
+U00034,2026-07-17,United States,Free,Organic,Mobile
+U00035,2026-11-16,Singapore,Free,Organic,Desktop
+U00036,2026-01-19,Canada,Free,Referral,Desktop
+U00037,2026-11-06,India,Pro,Organic,Mobile
+U00038,2026-10-25,United States,Free,Paid,Desktop
+U00039,2026-04-07,United States,Pro,Social,Desktop
+U00040,2026-08-15,India,Pro,Social,Desktop
+U00041,2026-02-25,United Kingdom,Free,Paid,Desktop
+U00042,2026-09-30,Australia,Free,Organic,Desktop
+U00043,2026-09-09,Germany,Free,Organic,Desktop
+U00044,2026-05-05,United Kingdom,Free,Organic,Mobile
+U00045,2026-01-20,Canada,Free,Social,Desktop
+U00046,2026-12-17,Singapore,Enterprise,Social,Desktop
+U00047,2026-06-08,United Kingdom,Free,Organic,Desktop
+U00048,2026-11-18,India,Pro,Organic,Desktop
+U00049,2026-09-01,Australia,Free,Referral,Tablet
+U00050,2026-10-07,United States,Enterprise,Organic,Desktop
+U00051,2026-10-01,Australia,Free,Social,Desktop
+U00052,2026-03-08,United States,Free,Organic,Desktop
+U00053,2026-05-09,India,Free,Organic,Mobile
+U00054,2026-06-15,Germany,Free,Referral,Mobile
+U00055,2026-06-27,India,Pro,Organic,Mobile
+U00056,2026-01-12,India,Free,Organic,Tablet
+U00057,2026-07-15,India,Free,Social,Mobile
+U00058,2026-02-21,United States,Free,Organic,Tablet
+U00059,2026-09-25,United States,Free,Referral,Desktop
+U00060,2026-09-02,United States,Free,Referral,Mobile
+U00061,2026-11-29,India,Free,Organic,Mobile
+U00062,2026-09-25,United Kingdom,Free,Organic,Mobile
+U00063,2026-05-10,United States,Free,Organic,Desktop
+U00064,2026-12-16,Australia,Free,Organic,Mobile
+U00065,2026-05-26,United Kingdom,Pro,Organic,Desktop
+U00066,2026-04-25,United Kingdom,Free,Paid,Mobile
+U00067,2026-11-23,United Kingdom,Free,Paid,Desktop
+U00068,2026-05-11,United States,Free,Social,Desktop
+U00069,2026-01-23,Canada,Free,Referral,Mobile
+U00070,2026-06-16,United Kingdom,Free,Paid,Desktop
+U00071,2026-10-14,United States,Free,Paid,Desktop
+U00072,2026-03-06,Singapore,Free,Organic,Desktop
+U00073,2026-06-14,Germany,Free,Organic,Mobile
+U00074,2026-02-12,Canada,Free,Referral,Mobile
+U00075,2026-09-04,Australia,Enterprise,Paid,Mobile
+U00076,2026-06-19,Australia,Free,Referral,Desktop
+U00077,2026-04-26,United States,Free,Organic,Mobile
+U00078,2026-03-20,India,Free,Social,Mobile
+U00079,2026-07-21,India,Free,Organic,Desktop
+U00080,2026-08-29,United States,Pro,Social,Desktop
+U00081,2026-12-06,United States,Free,Paid,Desktop
+U00082,2026-06-04,United States,Free,Paid,Desktop
+U00083,2026-02-23,India,Free,Paid,Desktop
+U00084,2026-10-27,Germany,Free,Organic,Desktop
+U00085,2026-08-14,Germany,Enterprise,Referral,Desktop
+U00086,2026-09-09,United States,Free,Paid,Desktop
+U00087,2026-01-31,United States,Pro,Paid,Desktop
+U00088,2026-04-20,United Kingdom,Free,Organic,Mobile
+U00089,2026-10-04,India,Enterprise,Organic,Desktop
+U00090,2026-10-27,Australia,Free,Organic,Desktop
+U00091,2026-06-04,Australia,Free,Referral,Mobile
+U00092,2026-10-17,Australia,Pro,Referral,Desktop
+U00093,2026-10-31,Australia,Free,Paid,Desktop
+U00094,2026-05-17,Singapore,Free,Paid,Desktop
+U00095,2026-11-20,United Kingdom,Enterprise,Paid,Desktop
+U00096,2026-04-11,United States,Free,Organic,Desktop
+U00097,2026-03-24,United States,Pro,Referral,Desktop
+U00098,2026-09-02,United Kingdom,Free,Organic,Desktop
+U00099,2026-08-17,United States,Pro,Organic,Desktop
+U00100,2026-02-16,United States,Pro,Organic,Tablet
+U00101,2026-10-27,Singapore,Free,Organic,Desktop
+U00102,2026-03-10,United States,Free,Organic,Desktop
+U00103,2026-10-17,Singapore,Free,Referral,Desktop
+U00104,2025-12-29,Germany,Free,Organic,Mobile
+U00105,2026-10-14,India,Pro,Organic,Mobile
+U00106,2026-10-11,Canada,Free,Organic,Mobile
+U00107,2026-10-08,United States,Free,Referral,Desktop
+U00108,2026-08-27,India,Free,Referral,Desktop
+U00109,2026-06-17,United States,Free,Organic,Mobile
+U00110,2026-09-11,Singapore,Pro,Organic,Desktop
+U00111,2026-04-07,United States,Free,Social,Tablet
+U00112,2026-10-08,United States,Free,Referral,Desktop
+U00113,2026-07-18,Canada,Pro,Paid,Desktop
+U00114,2026-06-12,India,Enterprise,Referral,Desktop
+U00115,2026-06-30,United Kingdom,Free,Paid,Desktop
+U00116,2026-07-23,India,Pro,Social,Mobile
+U00117,2026-01-09,United States,Free,Organic,Desktop
+U00118,2026-02-16,Canada,Pro,Paid,Desktop
+U00119,2026-03-26,United States,Free,Organic,Mobile
+U00120,2026-02-06,United States,Free,Paid,Mobile
+U00121,2026-06-05,United States,Free,Organic,Mobile
+U00122,2026-08-28,United States,Free,Organic,Tablet
+U00123,2026-08-23,United States,Free,Social,Mobile
+U00124,2026-06-17,United Kingdom,Free,Social,Desktop
+U00125,2026-11-04,United States,Free,Organic,Mobile
+U00126,2026-07-21,United States,Free,Social,Tablet
+U00127,2026-01-24,India,Free,Organic,Desktop
+U00128,2026-10-02,United States,Free,Referral,Mobile
+U00129,2026-07-25,Canada,Pro,Social,Desktop
+U00130,2026-08-16,Singapore,Enterprise,Organic,Mobile
+U00131,2026-07-21,United Kingdom,Free,Referral,Desktop
+U00132,2026-07-17,Australia,Free,Paid,Mobile
+U00133,2026-01-29,United States,Free,Organic,Desktop
+U00134,2026-07-19,United States,Free,Referral,Desktop
+U00135,2026-10-13,Canada,Pro,Organic,Desktop
+U00136,2026-04-17,Germany,Free,Paid,Mobile
+U00137,2026-08-04,Australia,Free,Organic,Desktop
+U00138,2026-01-07,United States,Free,Organic,Mobile
+U00139,2026-05-03,Germany,Free,Paid,Desktop
+U00140,2026-06-04,United Kingdom,Pro,Organic,Desktop
+U00141,2026-12-21,United States,Free,Referral,Desktop
+U00142,2026-03-15,United States,Free,Paid,Tablet
+U00143,2026-04-07,Singapore,Free,Paid,Desktop
+U00144,2026-05-25,United States,Pro,Organic,Mobile
+U00145,2026-12-25,Germany,Free,Social,Desktop
+U00146,2026-11-04,India,Pro,Paid,Mobile
+U00147,2026-01-08,Canada,Pro,Organic,Desktop
+U00148,2026-03-22,Canada,Free,Paid,Desktop
+U00149,2026-10-23,Australia,Pro,Paid,Desktop
+U00150,2026-01-17,United States,Free,Referral,Desktop
+U00151,2026-11-05,United States,Pro,Referral,Desktop
+U00152,2026-04-08,India,Free,Paid,Desktop
+U00153,2026-11-27,United Kingdom,Free,Social,Desktop
+U00154,2026-04-13,United States,Free,Referral,Tablet
+U00155,2026-06-03,United States,Free,Paid,Desktop
+U00156,2026-08-26,United States,Free,Paid,Mobile
+U00157,2026-02-11,United States,Free,Social,Desktop
+U00158,2026-07-18,United States,Free,Social,Desktop
+U00159,2026-06-29,Australia,Free,Organic,Desktop
+U00160,2026-10-09,United States,Free,Organic,Desktop
+U00161,2026-12-26,Singapore,Enterprise,Referral,Desktop
+U00162,2026-08-27,Singapore,Enterprise,Referral,Mobile
+U00163,2026-05-25,United States,Free,Referral,Mobile
+U00164,2026-05-24,Canada,Free,Paid,Desktop
+U00165,2026-05-28,India,Free,Social,Desktop
+U00166,2026-10-20,Canada,Pro,Referral,Desktop
+U00167,2026-04-23,United States,Free,Paid,Mobile
+U00168,2026-02-26,United States,Pro,Organic,Desktop
+U00169,2026-04-28,United States,Free,Referral,Desktop
+U00170,2026-01-04,India,Free,Organic,Desktop
+U00171,2026-02-03,Singapore,Pro,Referral,Desktop
+U00172,2026-01-28,Canada,Free,Referral,Mobile
+U00173,2026-10-05,Canada,Pro,Paid,Desktop
+U00174,2026-09-17,Singapore,Free,Referral,Desktop
+U00175,2026-09-08,Canada,Free,Organic,Mobile
+U00176,2026-06-14,United States,Free,Organic,Tablet
+U00177,2026-09-15,Australia,Free,Organic,Desktop
+U00178,2026-02-24,United Kingdom,Free,Social,Desktop
+U00179,2026-11-21,United States,Free,Social,Mobile
+U00180,2026-06-28,India,Free,Organic,Desktop
+U00181,2026-12-05,Singapore,Pro,Organic,Desktop
+U00182,2026-02-20,United States,Free,Referral,Desktop
+U00183,2026-06-27,India,Free,Paid,Desktop
+U00184,2026-09-07,United States,Pro,Organic,Tablet
+U00185,2026-06-26,United States,Free,Organic,Mobile
+U00186,2026-06-08,United States,Pro,Referral,Tablet
+U00187,2026-02-25,Canada,Free,Organic,Mobile
+U00188,2026-05-15,Australia,Free,Organic,Mobile
+U00189,2026-03-24,United States,Pro,Organic,Mobile
+U00190,2026-04-16,United States,Free,Paid,Mobile
+U00191,2026-09-03,United States,Free,Referral,Desktop
+U00192,2026-08-14,United States,Pro,Organic,Desktop
+U00193,2026-08-06,India,Free,Referral,Desktop
+U00194,2026-05-08,Canada,Pro,Referral,Desktop
+U00195,2026-12-13,India,Pro,Paid,Desktop
+U00196,2026-01-28,United Kingdom,Enterprise,Social,Desktop
+U00197,2026-05-01,India,Free,Organic,Desktop
+U00198,2026-02-08,United States,Free,Social,Desktop
+U00199,2026-04-30,United States,Pro,Paid,Desktop
+U00200,2026-12-14,Singapore,Free,Paid,Desktop
+U00201,2026-05-10,Germany,Free,Organic,Desktop
+U00202,2026-11-24,Australia,Free,Organic,Tablet
+U00203,2026-06-26,Australia,Free,Organic,Desktop
+U00204,2026-09-09,India,Free,Social,Desktop
+U00205,2026-06-12,Australia,Free,Referral,Desktop
+U00206,2026-04-03,United Kingdom,Free,Referral,Mobile
+U00207,2026-10-02,United States,Free,Referral,Mobile
+U00208,2026-12-16,United States,Pro,Organic,Desktop
+U00209,2026-04-02,United States,Free,Organic,Desktop
+U00210,2026-10-08,United States,Free,Referral,Mobile
+U00211,2026-04-01,United Kingdom,Free,Referral,Tablet
+U00212,2026-09-15,Canada,Free,Paid,Desktop
+U00213,2026-10-11,Germany,Enterprise,Paid,Desktop
+U00214,2026-06-09,India,Pro,Referral,Desktop
+U00215,2026-09-22,United States,Free,Paid,Desktop
+U00216,2026-04-05,Canada,Free,Organic,Mobile
+U00217,2026-01-25,United Kingdom,Free,Paid,Tablet
+U00218,2026-01-31,United States,Free,Paid,Tablet
+U00219,2026-06-08,United States,Free,Organic,Mobile
+U00220,2026-11-22,United States,Free,Organic,Desktop
+U00221,2026-02-11,United States,Free,Organic,Tablet
+U00222,2026-06-11,Germany,Free,Organic,Desktop
+U00223,2026-09-10,Germany,Free,Referral,Desktop
+U00224,2026-03-11,Canada,Free,Organic,Mobile
+U00225,2026-09-17,United States,Free,Paid,Desktop
+U00226,2026-04-17,Germany,Free,Organic,Mobile
+U00227,2026-10-18,Canada,Free,Organic,Tablet
+U00228,2026-07-26,United States,Free,Organic,Mobile
+U00229,2026-07-15,India,Free,Organic,Mobile
+U00230,2026-03-01,India,Free,Social,Desktop
+U00231,2026-06-14,United Kingdom,Pro,Organic,Desktop
+U00232,2026-11-05,United States,Pro,Organic,Mobile
+U00233,2026-01-03,India,Free,Organic,Desktop
+U00234,2026-09-30,United States,Free,Organic,Mobile
+U00235,2026-06-25,United States,Pro,Referral,Desktop
+U00236,2026-09-16,United States,Free,Paid,Desktop
+U00237,2026-08-26,Singapore,Free,Organic,Desktop
+U00238,2026-06-03,United States,Free,Referral,Mobile
+U00239,2026-04-18,United Kingdom,Free,Referral,Mobile
+U00240,2026-08-13,United States,Free,Paid,Tablet
+U00241,2026-02-16,Australia,Free,Referral,Desktop
+U00242,2026-07-28,India,Free,Organic,Desktop
+U00243,2026-01-30,Australia,Free,Paid,Desktop
+U00244,2026-08-21,United States,Free,Paid,Desktop
+U00245,2026-08-14,United States,Free,Referral,Desktop
+U00246,2026-01-26,India,Pro,Social,Desktop
+U00247,2026-09-30,United States,Free,Social,Desktop
+U00248,2026-05-28,Germany,Free,Organic,Desktop
+U00249,2026-10-11,Australia,Free,Paid,Mobile
+U00250,2026-01-11,India,Pro,Referral,Mobile
+U00251,2026-03-02,Singapore,Free,Referral,Desktop
+U00252,2026-06-25,India,Free,Referral,Desktop
+U00253,2026-03-05,United States,Free,Social,Mobile
+U00254,2026-04-26,India,Pro,Referral,Mobile
+U00255,2026-08-25,United States,Pro,Referral,Mobile
+U00256,2026-02-17,Germany,Pro,Organic,Desktop
+U00257,2026-09-01,United States,Free,Referral,Desktop
+U00258,2026-02-02,United States,Free,Social,Mobile
+U00259,2026-03-01,India,Free,Paid,Desktop
+U00260,2026-07-30,United States,Free,Organic,Desktop
+U00261,2026-10-13,United States,Pro,Social,Tablet
+U00262,2026-02-27,Canada,Free,Paid,Desktop
+U00263,2026-04-15,United States,Free,Referral,Mobile
+U00264,2026-11-30,India,Pro,Organic,Mobile
+U00265,2026-12-24,United States,Free,Referral,Desktop
+U00266,2026-07-27,United States,Free,Organic,Mobile
+U00267,2026-06-08,United States,Free,Organic,Desktop
+U00268,2026-05-02,Germany,Pro,Referral,Mobile
+U00269,2026-08-08,Singapore,Pro,Social,Mobile
+U00270,2026-07-31,United States,Free,Organic,Mobile
+U00271,2026-04-13,Singapore,Enterprise,Social,Desktop
+U00272,2026-01-04,India,Pro,Social,Mobile
+U00273,2026-02-20,India,Pro,Organic,Tablet
+U00274,2026-12-12,Canada,Pro,Organic,Mobile
+U00275,2026-05-29,Canada,Free,Paid,Mobile
+U00276,2026-06-21,Germany,Pro,Paid,Desktop
+U00277,2026-06-15,India,Free,Organic,Mobile
+U00278,2026-10-09,India,Pro,Paid,Desktop
+U00279,2026-01-19,United States,Free,Referral,Desktop
+U00280,2026-01-26,United States,Pro,Paid,Tablet
+U00281,2026-04-06,India,Enterprise,Paid,Tablet
+U00282,2026-06-23,United States,Free,Organic,Tablet
+U00283,2026-08-29,United States,Enterprise,Organic,Desktop
+U00284,2026-06-24,United States,Free,Organic,Desktop
+U00285,2026-06-06,United States,Free,Social,Desktop
+U00286,2026-12-05,India,Free,Social,Desktop
+U00287,2026-02-23,India,Pro,Paid,Mobile
+U00288,2026-07-24,United Kingdom,Free,Organic,Desktop
+U00289,2026-07-13,United States,Free,Referral,Desktop
+U00290,2026-06-18,United Kingdom,Free,Organic,Desktop
+U00291,2026-10-18,United Kingdom,Free,Organic,Desktop
+U00292,2026-04-03,Canada,Free,Organic,Mobile
+U00293,2026-12-11,India,Pro,Paid,Mobile
+U00294,2026-04-27,India,Pro,Organic,Desktop
+U00295,2026-07-14,India,Pro,Referral,Desktop
+U00296,2026-07-05,Singapore,Free,Social,Desktop
+U00297,2026-11-03,Germany,Enterprise,Paid,Desktop
+U00298,2026-06-05,India,Free,Organic,Tablet
+U00299,2026-04-10,India,Free,Social,Mobile
+U00300,2026-01-03,United States,Free,Referral,Desktop
+U00301,2026-05-09,Singapore,Free,Referral,Mobile
+U00302,2026-10-25,United States,Free,Paid,Desktop
+U00303,2025-12-30,United States,Pro,Social,Desktop
+U00304,2026-11-19,Singapore,Free,Referral,Desktop
+U00305,2026-07-13,Canada,Free,Referral,Desktop
+U00306,2026-02-16,United States,Free,Referral,Desktop
+U00307,2026-04-16,United States,Enterprise,Organic,Mobile
+U00308,2026-07-17,United States,Free,Paid,Tablet
+U00309,2026-04-21,India,Free,Organic,Desktop
+U00310,2026-02-04,United States,Free,Organic,Mobile
+U00311,2026-08-27,Singapore,Free,Organic,Desktop
+U00312,2026-08-30,Singapore,Free,Organic,Desktop
+U00313,2026-02-08,India,Free,Referral,Desktop
+U00314,2026-04-08,India,Free,Referral,Desktop
+U00315,2026-03-26,United States,Free,Organic,Desktop
+U00316,2026-08-25,United States,Free,Organic,Tablet
+U00317,2026-09-20,Canada,Free,Social,Mobile
+U00318,2026-09-19,United States,Pro,Social,Desktop
+U00319,2026-12-05,United States,Free,Referral,Mobile
+U00320,2026-10-04,United States,Free,Organic,Desktop
+U00321,2026-04-23,United States,Free,Organic,Mobile
+U00322,2026-02-04,United Kingdom,Free,Organic,Desktop
+U00323,2026-08-08,Canada,Pro,Organic,Desktop
+U00324,2026-11-27,Germany,Free,Social,Mobile
+U00325,2026-12-18,India,Free,Paid,Desktop
+U00326,2026-03-21,Australia,Free,Organic,Desktop
+U00327,2026-03-23,United Kingdom,Free,Social,Desktop
+U00328,2026-01-09,Australia,Pro,Referral,Desktop
+U00329,2026-02-16,India,Free,Organic,Desktop
+U00330,2026-07-18,United States,Free,Referral,Mobile
+U00331,2026-07-15,Singapore,Pro,Organic,Mobile
+U00332,2026-05-11,United States,Pro,Social,Desktop
+U00333,2026-04-19,United States,Free,Organic,Desktop
+U00334,2026-10-26,United States,Free,Paid,Mobile
+U00335,2026-06-13,United Kingdom,Free,Organic,Mobile
+U00336,2026-10-18,United Kingdom,Pro,Social,Mobile
+U00337,2026-12-14,India,Pro,Referral,Desktop
+U00338,2026-04-22,Australia,Pro,Referral,Desktop
+U00339,2026-03-11,United States,Pro,Organic,Desktop
+U00340,2026-12-10,India,Free,Social,Desktop
+U00341,2026-08-16,United States,Free,Referral,Desktop
+U00342,2026-04-12,Germany,Free,Organic,Desktop
+U00343,2026-08-11,United States,Pro,Social,Mobile
+U00344,2026-07-03,United States,Free,Organic,Desktop
+U00345,2026-11-23,India,Free,Organic,Mobile
+U00346,2026-03-30,Canada,Free,Referral,Desktop
+U00347,2026-12-24,Germany,Pro,Organic,Desktop
+U00348,2026-12-04,India,Pro,Referral,Mobile
+U00349,2026-03-03,Germany,Pro,Organic,Mobile
+U00350,2026-02-25,United Kingdom,Free,Organic,Desktop
+U00351,2026-07-10,United States,Pro,Organic,Mobile
+U00352,2026-01-12,United States,Pro,Organic,Desktop
+U00353,2026-04-15,United States,Pro,Social,Desktop
+U00354,2026-06-04,United States,Pro,Referral,Mobile
+U00355,2026-12-16,India,Pro,Referral,Mobile
+U00356,2026-12-25,United Kingdom,Pro,Organic,Desktop
+U00357,2026-02-20,India,Free,Paid,Tablet
+U00358,2026-11-18,India,Free,Organic,Mobile
+U00359,2026-01-29,Canada,Free,Organic,Mobile
+U00360,2026-09-26,India,Pro,Paid,Desktop
+U00361,2026-11-01,United States,Free,Referral,Desktop
+U00362,2026-11-18,United States,Free,Paid,Desktop
+U00363,2026-03-18,India,Free,Social,Mobile
+U00364,2026-11-19,India,Pro,Paid,Desktop
+U00365,2026-02-07,United States,Pro,Organic,Mobile
+U00366,2026-07-04,United States,Enterprise,Organic,Desktop
+U00367,2026-06-16,Canada,Free,Organic,Mobile
+U00368,2026-04-21,India,Pro,Paid,Mobile
+U00369,2026-01-04,United States,Pro,Social,Mobile
+U00370,2026-10-05,United Kingdom,Free,Social,Mobile
+U00371,2026-04-28,Australia,Free,Organic,Mobile
+U00372,2026-08-26,United States,Enterprise,Paid,Desktop
+U00373,2026-05-26,Australia,Free,Referral,Mobile
+U00374,2026-05-12,United States,Free,Paid,Tablet
+U00375,2026-11-16,India,Pro,Referral,Desktop
+U00376,2026-01-30,United Kingdom,Pro,Organic,Desktop
+U00377,2026-09-22,United States,Free,Organic,Tablet
+U00378,2026-09-26,Australia,Pro,Social,Desktop
+U00379,2026-05-15,United Kingdom,Free,Referral,Desktop
+U00380,2026-04-02,Singapore,Pro,Organic,Desktop
+U00381,2025-12-28,United States,Free,Organic,Desktop
+U00382,2026-12-04,Australia,Pro,Organic,Desktop
+U00383,2026-12-08,Australia,Pro,Social,Desktop
+U00384,2026-03-25,India,Free,Organic,Tablet
+U00385,2026-01-07,United States,Free,Organic,Desktop
+U00386,2026-02-09,Canada,Pro,Paid,Desktop
+U00387,2026-01-20,India,Free,Referral,Mobile
+U00388,2026-10-27,Singapore,Free,Organic,Mobile
+U00389,2026-11-18,United Kingdom,Free,Organic,Desktop
+U00390,2026-02-21,United States,Enterprise,Organic,Desktop
+U00391,2026-09-26,United States,Free,Organic,Mobile
+U00392,2026-03-02,Canada,Free,Organic,Mobile
+U00393,2026-05-10,Singapore,Enterprise,Organic,Desktop
+U00394,2026-08-03,United States,Free,Paid,Desktop
+U00395,2026-09-16,Canada,Free,Social,Mobile
+U00396,2026-11-12,Australia,Free,Social,Mobile
+U00397,2026-01-12,United States,Free,Organic,Desktop
+U00398,2026-03-08,United States,Free,Organic,Mobile
+U00399,2026-04-08,Canada,Pro,Social,Mobile
+U00400,2026-04-19,India,Free,Paid,Mobile
+U00401,2026-12-27,United States,Pro,Referral,Mobile
+U00402,2026-10-07,Australia,Free,Organic,Mobile
+U00403,2026-04-23,India,Free,Organic,Desktop
+U00404,2026-12-17,Australia,Free,Referral,Desktop
+U00405,2026-06-27,Australia,Free,Referral,Mobile
+U00406,2026-06-28,Germany,Pro,Organic,Mobile
+U00407,2026-06-03,India,Free,Social,Desktop
+U00408,2026-02-17,United States,Free,Referral,Desktop
+U00409,2026-12-03,India,Free,Referral,Mobile
+U00410,2026-01-01,United States,Pro,Organic,Mobile
+U00411,2026-02-28,India,Free,Paid,Desktop
+U00412,2026-03-21,United States,Pro,Paid,Desktop
+U00413,2026-04-08,India,Free,Organic,Desktop
+U00414,2026-02-13,United States,Free,Referral,Tablet
+U00415,2026-01-02,United States,Pro,Paid,Mobile
+U00416,2026-09-01,United States,Free,Paid,Desktop
+U00417,2026-12-16,India,Free,Organic,Desktop
+U00418,2026-02-09,Germany,Enterprise,Social,Mobile
+U00419,2026-04-14,United States,Free,Referral,Desktop
+U00420,2026-06-30,Australia,Free,Organic,Tablet
+U00421,2026-12-01,Australia,Free,Organic,Desktop
+U00422,2026-09-07,United States,Free,Organic,Desktop
+U00423,2026-10-03,India,Pro,Organic,Desktop
+U00424,2026-07-27,United Kingdom,Free,Referral,Desktop
+U00425,2026-05-28,United States,Enterprise,Paid,Mobile
+U00426,2026-03-10,India,Free,Organic,Mobile
+U00427,2026-11-08,United States,Enterprise,Social,Desktop
+U00428,2026-10-17,Australia,Pro,Organic,Desktop
+U00429,2026-01-05,Australia,Pro,Referral,Mobile
+U00430,2026-09-14,Germany,Free,Social,Mobile
+U00431,2026-01-26,India,Free,Paid,Desktop
+U00432,2026-09-23,India,Free,Referral,Desktop
+U00433,2026-10-25,Singapore,Pro,Paid,Desktop
+U00434,2026-02-12,United States,Free,Organic,Desktop
+U00435,2026-06-03,United States,Pro,Organic,Mobile
+U00436,2026-02-10,India,Free,Referral,Desktop
+U00437,2026-07-22,United States,Pro,Organic,Desktop
+U00438,2026-12-01,United States,Free,Organic,Mobile
+U00439,2026-01-25,United States,Enterprise,Organic,Desktop
+U00440,2026-05-21,India,Free,Social,Desktop
+U00441,2026-12-18,United States,Free,Social,Desktop
+U00442,2026-04-16,United States,Pro,Paid,Tablet
+U00443,2026-02-13,United States,Pro,Paid,Mobile
+U00444,2026-06-23,United Kingdom,Pro,Organic,Desktop
+U00445,2026-07-01,Australia,Enterprise,Organic,Mobile
+U00446,2026-08-26,United States,Free,Paid,Desktop
+U00447,2026-04-20,Canada,Pro,Referral,Desktop
+U00448,2026-12-11,Germany,Free,Organic,Desktop
+U00449,2026-07-05,United States,Free,Referral,Desktop
+U00450,2026-04-10,Germany,Free,Referral,Desktop
+U00451,2026-12-13,Canada,Free,Organic,Tablet
+U00452,2026-11-30,India,Free,Organic,Desktop
+U00453,2026-06-27,United States,Pro,Referral,Mobile
+U00454,2026-01-05,United States,Free,Referral,Mobile
+U00455,2026-08-02,Singapore,Enterprise,Social,Desktop
+U00456,2026-07-18,Germany,Free,Referral,Desktop
+U00457,2026-02-19,Singapore,Free,Paid,Desktop
+U00458,2026-08-16,Australia,Free,Paid,Desktop
+U00459,2026-10-30,United States,Free,Organic,Desktop
+U00460,2026-02-03,Germany,Free,Paid,Tablet
+U00461,2026-09-17,United Kingdom,Pro,Referral,Mobile
+U00462,2026-02-16,Germany,Free,Referral,Desktop
+U00463,2026-09-27,United States,Free,Organic,Desktop
+U00464,2026-05-29,United States,Pro,Social,Desktop
+U00465,2025-12-29,Germany,Free,Social,Tablet
+U00466,2026-12-15,Germany,Pro,Organic,Desktop
+U00467,2026-02-25,India,Pro,Organic,Desktop
+U00468,2026-08-02,United States,Free,Organic,Mobile
+U00469,2026-03-03,United States,Free,Paid,Desktop
+U00470,2026-12-03,Singapore,Free,Referral,Desktop
+U00471,2026-09-23,United Kingdom,Free,Organic,Mobile
+U00472,2026-10-17,United Kingdom,Free,Paid,Desktop
+U00473,2026-06-03,India,Enterprise,Organic,Desktop
+U00474,2026-06-16,United Kingdom,Free,Referral,Desktop
+U00475,2026-08-16,India,Pro,Organic,Desktop
+U00476,2026-10-10,United Kingdom,Free,Referral,Tablet
+U00477,2026-11-01,Germany,Free,Referral,Desktop
+U00478,2026-01-02,Australia,Free,Organic,Mobile
+U00479,2026-08-26,Singapore,Free,Referral,Desktop
+U00480,2026-02-04,India,Enterprise,Social,Mobile
+U00481,2026-04-11,United Kingdom,Free,Referral,Tablet
+U00482,2026-10-26,Canada,Free,Social,Desktop
+U00483,2026-03-28,Australia,Free,Referral,Tablet
+U00484,2026-10-14,India,Free,Paid,Mobile
+U00485,2026-06-14,Canada,Pro,Organic,Mobile
+U00486,2026-03-22,Canada,Pro,Paid,Desktop
+U00487,2026-04-28,Canada,Pro,Organic,Mobile
+U00488,2026-07-09,Canada,Free,Organic,Desktop
+U00489,2026-10-03,United States,Free,Organic,Tablet
+U00490,2026-08-05,India,Pro,Organic,Mobile
+U00491,2026-12-03,India,Free,Social,Desktop
+U00492,2026-11-09,United States,Pro,Social,Tablet
+U00493,2026-09-28,Australia,Free,Paid,Mobile
+U00494,2026-08-04,India,Free,Organic,Desktop
+U00495,2026-04-12,United States,Pro,Social,Desktop
+U00496,2026-05-27,Germany,Free,Paid,Desktop
+U00497,2026-02-08,Canada,Enterprise,Organic,Desktop
+U00498,2026-05-12,Germany,Free,Referral,Desktop
+U00499,2026-12-01,United Kingdom,Free,Paid,Tablet
+U00500,2026-05-31,Australia,Free,Organic,Desktop
+U00501,2026-02-06,United Kingdom,Free,Referral,Mobile
+U00502,2026-08-22,India,Free,Paid,Mobile
+U00503,2026-12-14,United States,Free,Organic,Mobile
+U00504,2026-11-09,India,Free,Referral,Desktop
+U00505,2026-04-06,Canada,Pro,Referral,Desktop
+U00506,2026-06-11,India,Free,Paid,Mobile
+U00507,2026-07-09,India,Free,Social,Desktop
+U00508,2026-03-27,Germany,Free,Paid,Desktop
+U00509,2026-04-04,Canada,Pro,Referral,Mobile
+U00510,2026-03-23,United States,Free,Referral,Desktop
+U00511,2026-12-26,Singapore,Free,Referral,Desktop
+U00512,2026-09-26,Canada,Free,Referral,Desktop
+U00513,2026-10-30,Singapore,Free,Organic,Desktop
+U00514,2026-10-21,Singapore,Free,Paid,Mobile
+U00515,2026-12-13,Australia,Free,Paid,Desktop
+U00516,2026-02-03,Germany,Enterprise,Referral,Tablet
+U00517,2026-11-14,India,Free,Social,Mobile
+U00518,2026-01-20,United States,Free,Paid,Desktop
+U00519,2026-06-19,India,Free,Organic,Desktop
+U00520,2026-08-01,Germany,Free,Organic,Desktop
+U00521,2026-05-06,India,Free,Organic,Mobile
+U00522,2026-02-18,Australia,Free,Organic,Mobile
+U00523,2026-03-07,United States,Free,Referral,Desktop
+U00524,2026-10-24,United Kingdom,Pro,Organic,Desktop
+U00525,2026-04-22,India,Free,Organic,Desktop
+U00526,2026-04-19,United Kingdom,Pro,Organic,Desktop
+U00527,2026-11-29,United States,Free,Paid,Desktop
+U00528,2026-02-17,United States,Free,Paid,Desktop
+U00529,2026-11-26,Australia,Enterprise,Organic,Mobile
+U00530,2026-11-29,India,Pro,Organic,Desktop
+U00531,2026-08-03,United States,Free,Organic,Desktop
+U00532,2026-02-25,United States,Pro,Organic,Mobile
+U00533,2026-02-22,India,Free,Organic,Tablet
+U00534,2026-04-10,United States,Free,Organic,Desktop
+U00535,2026-07-26,Canada,Pro,Organic,Mobile
+U00536,2026-02-21,Germany,Pro,Social,Desktop
+U00537,2026-06-11,United States,Free,Referral,Mobile
+U00538,2026-02-07,India,Free,Paid,Desktop
+U00539,2026-07-12,United States,Free,Organic,Mobile
+U00540,2026-01-03,United States,Free,Organic,Desktop
+U00541,2026-09-12,Australia,Enterprise,Social,Tablet
+U00542,2026-01-16,India,Free,Organic,Tablet
+U00543,2026-03-08,Australia,Free,Referral,Desktop
+U00544,2026-02-28,United States,Free,Social,Desktop
+U00545,2026-10-27,United States,Free,Referral,Desktop
+U00546,2026-01-15,India,Free,Organic,Desktop
+U00547,2026-06-02,India,Enterprise,Referral,Mobile
+U00548,2026-07-31,Singapore,Free,Organic,Mobile
+U00549,2026-07-03,United States,Pro,Organic,Desktop
+U00550,2026-09-02,Australia,Free,Organic,Desktop
+U00551,2026-10-16,Australia,Free,Social,Mobile
+U00552,2026-05-20,India,Free,Paid,Desktop
+U00553,2026-10-26,United States,Free,Organic,Mobile
+U00554,2026-04-22,India,Free,Organic,Desktop
+U00555,2026-12-22,United States,Pro,Paid,Desktop
+U00556,2026-06-29,Germany,Pro,Social,Desktop
+U00557,2026-09-22,India,Free,Organic,Desktop
+U00558,2026-11-12,Australia,Free,Organic,Mobile
+U00559,2026-10-13,India,Pro,Social,Desktop
+U00560,2026-11-03,India,Free,Social,Mobile
+U00561,2026-07-11,Canada,Pro,Social,Mobile
+U00562,2026-01-11,India,Free,Organic,Desktop
+U00563,2026-06-25,Australia,Free,Organic,Desktop
+U00564,2026-03-03,United States,Free,Referral,Mobile
+U00565,2026-11-17,Singapore,Enterprise,Organic,Mobile
+U00566,2026-03-23,Germany,Free,Social,Desktop
+U00567,2026-03-20,Australia,Pro,Organic,Desktop
+U00568,2026-03-28,India,Free,Referral,Mobile
+U00569,2026-08-19,Australia,Free,Social,Desktop
+U00570,2026-07-24,United States,Pro,Social,Mobile
+U00571,2026-12-09,Germany,Free,Paid,Desktop
+U00572,2026-05-28,United States,Free,Social,Mobile
+U00573,2026-04-09,United States,Free,Organic,Desktop
+U00574,2026-01-14,United Kingdom,Pro,Organic,Mobile
+U00575,2025-12-29,United States,Free,Organic,Desktop
+U00576,2026-05-12,United Kingdom,Free,Social,Desktop
+U00577,2026-11-30,Germany,Enterprise,Social,Desktop
+U00578,2026-07-06,United States,Pro,Organic,Mobile
+U00579,2026-11-19,Canada,Pro,Organic,Desktop
+U00580,2026-02-02,United States,Pro,Organic,Desktop
+U00581,2026-01-30,Germany,Pro,Organic,Mobile
+U00582,2026-10-28,Germany,Free,Paid,Desktop
+U00583,2026-02-04,United Kingdom,Free,Organic,Desktop
+U00584,2026-01-15,Canada,Pro,Paid,Mobile
+U00585,2026-05-23,Australia,Pro,Referral,Mobile
+U00586,2026-11-30,Germany,Enterprise,Organic,Mobile
+U00587,2026-09-05,United Kingdom,Free,Organic,Desktop
+U00588,2026-02-01,India,Free,Social,Desktop
+U00589,2026-10-29,Germany,Free,Referral,Mobile
+U00590,2026-10-31,United States,Free,Referral,Desktop
+U00591,2026-10-16,Germany,Free,Organic,Mobile
+U00592,2026-11-22,United States,Pro,Social,Desktop
+U00593,2026-03-24,Germany,Free,Paid,Mobile
+U00594,2026-12-20,United States,Free,Paid,Mobile
+U00595,2026-04-23,United States,Free,Referral,Desktop
+U00596,2026-10-16,Singapore,Free,Social,Desktop
+U00597,2026-07-27,Australia,Pro,Organic,Desktop
+U00598,2026-10-08,Australia,Free,Paid,Desktop
+U00599,2026-08-13,Singapore,Free,Referral,Mobile
+U00600,2026-08-19,United Kingdom,Free,Referral,Desktop
+U00601,2026-08-09,United States,Free,Social,Desktop
+U00602,2026-10-08,United States,Free,Social,Desktop
+U00603,2026-09-23,India,Pro,Referral,Mobile
+U00604,2026-02-14,United States,Pro,Referral,Desktop
+U00605,2026-10-25,Singapore,Free,Social,Desktop
+U00606,2026-07-11,United States,Free,Social,Tablet
+U00607,2026-04-24,United States,Free,Paid,Desktop
+U00608,2026-07-03,United States,Free,Organic,Desktop
+U00609,2026-12-15,United States,Free,Organic,Tablet
+U00610,2026-11-05,United States,Pro,Social,Desktop
+U00611,2026-10-28,India,Free,Paid,Tablet
+U00612,2026-06-14,United States,Pro,Paid,Mobile
+U00613,2026-10-09,India,Free,Paid,Mobile
+U00614,2026-05-16,Australia,Pro,Referral,Desktop
+U00615,2026-09-04,India,Free,Referral,Desktop
+U00616,2026-08-18,Canada,Free,Paid,Desktop
+U00617,2026-03-28,United Kingdom,Free,Organic,Desktop
+U00618,2026-04-03,United States,Pro,Paid,Desktop
+U00619,2026-01-18,United States,Free,Paid,Desktop
+U00620,2026-02-16,Singapore,Free,Paid,Mobile
+U00621,2026-06-03,India,Free,Organic,Desktop
+U00622,2026-06-19,United States,Free,Paid,Mobile
+U00623,2026-02-25,United Kingdom,Free,Organic,Tablet
+U00624,2026-05-28,Australia,Free,Organic,Mobile
+U00625,2026-08-05,India,Free,Referral,Mobile
+U00626,2026-03-22,India,Free,Organic,Mobile
+U00627,2026-04-29,Australia,Pro,Social,Desktop
+U00628,2026-05-10,Canada,Pro,Social,Desktop
+U00629,2026-06-29,India,Free,Organic,Tablet
+U00630,2026-05-10,United States,Free,Paid,Mobile
+U00631,2026-09-22,United States,Free,Referral,Mobile
+U00632,2026-04-25,Singapore,Free,Paid,Tablet
+U00633,2026-06-03,India,Free,Social,Desktop
+U00634,2026-05-14,United Kingdom,Free,Referral,Desktop
+U00635,2026-03-03,India,Free,Organic,Mobile
+U00636,2026-09-03,United States,Pro,Organic,Desktop
+U00637,2026-03-23,Germany,Free,Referral,Desktop
+U00638,2026-04-14,United States,Pro,Social,Mobile
+U00639,2026-10-13,Germany,Free,Referral,Mobile
+U00640,2026-12-09,India,Free,Organic,Desktop
+U00641,2026-08-29,United States,Free,Organic,Mobile
+U00642,2026-11-27,United States,Pro,Social,Desktop
+U00643,2026-11-04,Germany,Pro,Organic,Mobile
+U00644,2026-06-21,United States,Free,Paid,Desktop
+U00645,2026-10-04,United States,Free,Paid,Mobile
+U00646,2026-04-26,Germany,Free,Organic,Desktop
+U00647,2026-06-13,United Kingdom,Free,Organic,Desktop
+U00648,2026-07-10,United Kingdom,Free,Organic,Desktop
+U00649,2026-12-13,United States,Free,Organic,Desktop
+U00650,2026-11-02,Australia,Free,Paid,Desktop
+U00651,2026-06-24,United States,Pro,Paid,Mobile
+U00652,2026-08-22,United States,Free,Organic,Mobile
+U00653,2026-03-11,United States,Free,Referral,Desktop
+U00654,2026-10-17,United States,Free,Organic,Mobile
+U00655,2026-07-17,United States,Free,Organic,Mobile
+U00656,2026-07-09,United States,Free,Paid,Mobile
+U00657,2026-10-03,United States,Pro,Paid,Desktop
+U00658,2026-08-15,United Kingdom,Pro,Paid,Desktop
+U00659,2026-01-22,Australia,Free,Organic,Tablet
+U00660,2026-04-11,United States,Pro,Referral,Desktop
+U00661,2026-03-01,United States,Free,Referral,Desktop
+U00662,2026-09-21,Australia,Free,Social,Mobile
+U00663,2026-01-08,Australia,Free,Paid,Desktop
+U00664,2026-03-11,Canada,Free,Social,Mobile
+U00665,2026-08-02,United States,Free,Organic,Desktop
+U00666,2026-09-07,United Kingdom,Pro,Referral,Mobile
+U00667,2026-06-29,United States,Free,Paid,Tablet
+U00668,2026-11-07,United States,Pro,Organic,Tablet
+U00669,2026-11-28,United Kingdom,Pro,Referral,Tablet
+U00670,2026-02-13,India,Pro,Referral,Mobile
+U00671,2026-12-10,United Kingdom,Free,Social,Desktop
+U00672,2026-08-08,India,Pro,Organic,Tablet
+U00673,2026-08-16,United States,Free,Social,Tablet
+U00674,2026-01-30,United States,Free,Referral,Desktop
+U00675,2026-08-11,Germany,Free,Referral,Desktop
+U00676,2026-09-18,Australia,Pro,Referral,Desktop
+U00677,2026-07-27,United States,Free,Organic,Desktop
+U00678,2026-01-26,India,Free,Social,Mobile
+U00679,2026-07-06,United States,Pro,Social,Desktop
+U00680,2026-12-04,United States,Free,Social,Desktop
+U00681,2026-09-17,Canada,Pro,Social,Desktop
+U00682,2026-02-15,United States,Free,Paid,Desktop
+U00683,2026-12-13,United Kingdom,Free,Referral,Tablet
+U00684,2026-12-12,India,Free,Social,Desktop
+U00685,2026-02-26,United States,Free,Organic,Desktop
+U00686,2026-10-16,United States,Free,Paid,Desktop
+U00687,2026-05-24,United States,Free,Referral,Mobile
+U00688,2026-08-01,Singapore,Free,Paid,Mobile
+U00689,2026-06-07,India,Pro,Organic,Desktop
+U00690,2026-10-09,United Kingdom,Pro,Organic,Desktop
+U00691,2026-12-26,United States,Free,Organic,Desktop
+U00692,2026-10-14,India,Free,Referral,Desktop
+U00693,2026-12-02,United States,Free,Referral,Mobile
+U00694,2026-12-08,India,Pro,Organic,Desktop
+U00695,2026-01-28,Germany,Pro,Organic,Desktop
+U00696,2026-03-29,United Kingdom,Free,Referral,Desktop
+U00697,2026-09-17,United States,Free,Organic,Desktop
+U00698,2026-07-30,United States,Pro,Paid,Desktop
+U00699,2026-01-14,United States,Pro,Organic,Desktop
+U00700,2026-01-30,United Kingdom,Free,Referral,Desktop
+U00701,2026-07-05,Australia,Pro,Organic,Desktop
+U00702,2026-08-09,United States,Free,Referral,Desktop
+U00703,2026-02-26,India,Free,Referral,Tablet
+U00704,2026-02-27,Canada,Pro,Referral,Desktop
+U00705,2026-02-12,United States,Free,Referral,Desktop
+U00706,2026-07-21,United States,Free,Referral,Desktop
+U00707,2025-12-29,United States,Pro,Organic,Mobile
+U00708,2026-07-24,Canada,Pro,Referral,Tablet
+U00709,2026-06-19,United Kingdom,Free,Organic,Mobile
+U00710,2026-06-15,Canada,Free,Paid,Mobile
+U00711,2026-09-01,Australia,Pro,Referral,Mobile
+U00712,2026-07-06,Germany,Free,Paid,Desktop
+U00713,2026-09-19,Singapore,Enterprise,Referral,Mobile
+U00714,2026-10-02,Germany,Pro,Organic,Mobile
+U00715,2026-11-28,Australia,Free,Organic,Desktop
+U00716,2026-10-15,Australia,Free,Organic,Desktop
+U00717,2026-07-04,Canada,Pro,Referral,Desktop
+U00718,2026-06-25,Germany,Enterprise,Paid,Desktop
+U00719,2026-03-23,Singapore,Free,Paid,Mobile
+U00720,2026-08-03,India,Free,Referral,Desktop
+U00721,2026-02-15,India,Pro,Organic,Mobile
+U00722,2026-12-02,India,Free,Social,Tablet
+U00723,2026-11-01,Australia,Free,Organic,Desktop
+U00724,2026-02-08,United Kingdom,Pro,Organic,Desktop
+U00725,2026-10-10,Germany,Pro,Social,Mobile
+U00726,2026-02-07,Germany,Pro,Organic,Mobile
+U00727,2026-09-16,Singapore,Pro,Organic,Desktop
+U00728,2026-01-28,United States,Free,Organic,Desktop
+U00729,2026-06-23,Canada,Pro,Referral,Mobile
+U00730,2026-08-24,Germany,Free,Organic,Tablet
+U00731,2026-09-19,Singapore,Free,Paid,Desktop
+U00732,2026-05-29,Australia,Pro,Referral,Desktop
+U00733,2026-11-29,India,Pro,Organic,Tablet
+U00734,2026-10-06,India,Pro,Organic,Desktop
+U00735,2026-03-13,United States,Free,Paid,Desktop
+U00736,2026-08-29,Singapore,Enterprise,Organic,Desktop
+U00737,2026-09-20,United States,Free,Paid,Desktop
+U00738,2026-04-28,Canada,Pro,Referral,Desktop
+U00739,2026-09-23,Germany,Pro,Organic,Mobile
+U00740,2026-11-20,United Kingdom,Free,Referral,Mobile
+U00741,2026-10-22,United States,Pro,Referral,Desktop
+U00742,2026-10-02,United States,Free,Referral,Desktop
+U00743,2026-08-16,Australia,Pro,Paid,Desktop
+U00744,2026-04-05,India,Pro,Social,Mobile
+U00745,2026-10-14,United States,Pro,Paid,Mobile
+U00746,2026-05-09,Canada,Free,Referral,Mobile
+U00747,2026-07-09,United States,Free,Referral,Mobile
+U00748,2026-04-21,Australia,Enterprise,Referral,Mobile
+U00749,2026-04-20,United States,Enterprise,Organic,Mobile
+U00750,2026-02-22,United States,Enterprise,Paid,Desktop
+U00751,2026-12-13,United States,Free,Social,Tablet
+U00752,2026-02-19,India,Free,Organic,Mobile
+U00753,2026-01-27,United Kingdom,Pro,Social,Desktop
+U00754,2026-12-04,Germany,Pro,Paid,Desktop
+U00755,2026-07-18,United Kingdom,Free,Referral,Mobile
+U00756,2026-06-05,United States,Free,Social,Desktop
+U00757,2026-09-22,United States,Free,Organic,Mobile
+U00758,2026-05-16,United States,Free,Organic,Desktop
+U00759,2026-02-11,Australia,Free,Organic,Desktop
+U00760,2026-09-20,United States,Free,Referral,Desktop
+U00761,2026-03-01,Singapore,Free,Organic,Mobile
+U00762,2026-07-17,United States,Pro,Social,Desktop
+U00763,2026-12-09,United States,Pro,Organic,Mobile
+U00764,2026-12-04,United States,Enterprise,Organic,Desktop
+U00765,2026-05-08,United States,Free,Referral,Desktop
+U00766,2026-10-08,Germany,Free,Organic,Desktop
+U00767,2026-08-08,India,Free,Paid,Desktop
+U00768,2026-06-20,United States,Free,Organic,Mobile
+U00769,2026-02-16,India,Free,Social,Mobile
+U00770,2026-05-13,India,Pro,Paid,Desktop
+U00771,2026-08-22,Singapore,Pro,Organic,Desktop
+U00772,2026-12-23,Singapore,Pro,Organic,Mobile
+U00773,2025-12-28,Canada,Free,Organic,Mobile
+U00774,2026-09-15,Germany,Free,Social,Desktop
+U00775,2026-11-01,Germany,Free,Paid,Mobile
+U00776,2026-12-10,India,Free,Referral,Desktop
+U00777,2026-05-31,Canada,Pro,Organic,Desktop
+U00778,2026-02-08,United States,Free,Social,Mobile
+U00779,2026-04-05,Germany,Pro,Organic,Mobile
+U00780,2026-11-03,Singapore,Free,Paid,Mobile
+U00781,2026-11-13,United States,Enterprise,Paid,Desktop
+U00782,2026-08-17,Australia,Enterprise,Organic,Desktop
+U00783,2026-02-09,Singapore,Free,Referral,Mobile
+U00784,2026-02-09,United States,Pro,Organic,Desktop
+U00785,2026-06-20,India,Free,Organic,Desktop
+U00786,2026-07-30,Australia,Pro,Social,Mobile
+U00787,2026-01-07,Singapore,Pro,Paid,Desktop
+U00788,2026-09-04,United States,Pro,Paid,Desktop
+U00789,2026-07-14,United States,Pro,Referral,Desktop
+U00790,2025-12-31,Canada,Free,Organic,Mobile
+U00791,2026-01-31,United States,Pro,Paid,Desktop
+U00792,2026-06-11,United States,Pro,Referral,Desktop
+U00793,2026-09-17,United States,Free,Organic,Desktop
+U00794,2026-10-25,United States,Free,Referral,Desktop
+U00795,2026-06-02,India,Pro,Referral,Desktop
+U00796,2026-04-14,India,Free,Paid,Mobile
+U00797,2026-12-16,India,Free,Organic,Desktop
+U00798,2026-06-12,Germany,Pro,Social,Desktop
+U00799,2026-04-21,United Kingdom,Pro,Organic,Desktop
+U00800,2026-06-06,United States,Free,Organic,Desktop
+U00801,2025-12-31,United States,Free,Organic,Desktop
+U00802,2026-04-16,United States,Free,Paid,Mobile
+U00803,2026-07-03,United States,Pro,Organic,Mobile
+U00804,2026-11-28,United States,Free,Referral,Mobile
+U00805,2026-09-23,United States,Free,Organic,Desktop
+U00806,2026-10-08,United States,Pro,Paid,Mobile
+U00807,2026-07-14,India,Pro,Paid,Mobile
+U00808,2026-02-05,India,Pro,Organic,Desktop
+U00809,2026-05-19,Singapore,Free,Social,Desktop
+U00810,2026-12-26,Germany,Pro,Organic,Mobile
+U00811,2026-01-12,India,Free,Organic,Desktop
+U00812,2026-11-13,United States,Free,Referral,Desktop
+U00813,2026-09-03,India,Pro,Paid,Mobile
+U00814,2026-04-09,United States,Pro,Organic,Desktop
+U00815,2026-10-07,United Kingdom,Free,Referral,Tablet
+U00816,2026-10-29,United Kingdom,Pro,Organic,Desktop
+U00817,2026-01-11,United Kingdom,Free,Referral,Desktop
+U00818,2026-02-03,United States,Free,Paid,Desktop
+U00819,2026-08-27,Canada,Free,Social,Desktop
+U00820,2026-12-27,Australia,Free,Referral,Mobile
+U00821,2026-01-04,Germany,Pro,Referral,Mobile
+U00822,2026-08-27,India,Pro,Referral,Mobile
+U00823,2026-02-14,India,Pro,Organic,Desktop
+U00824,2026-08-21,United States,Free,Organic,Desktop
+U00825,2026-08-12,Canada,Free,Social,Desktop
+U00826,2026-01-29,India,Free,Organic,Desktop
+U00827,2026-09-02,United States,Pro,Paid,Mobile
+U00828,2026-11-20,United States,Free,Organic,Desktop
+U00829,2026-11-08,Singapore,Free,Paid,Desktop
+U00830,2026-01-06,India,Pro,Organic,Desktop
+U00831,2026-03-27,India,Pro,Social,Mobile
+U00832,2026-03-25,India,Free,Paid,Desktop
+U00833,2026-06-10,United Kingdom,Free,Organic,Mobile
+U00834,2026-02-17,India,Pro,Paid,Mobile
+U00835,2026-11-04,United States,Free,Referral,Mobile
+U00836,2026-10-07,United Kingdom,Free,Organic,Desktop
+U00837,2026-10-18,Canada,Pro,Organic,Desktop
+U00838,2026-03-09,United States,Free,Paid,Desktop
+U00839,2026-01-01,Germany,Free,Paid,Mobile
+U00840,2026-11-25,United States,Free,Organic,Tablet
+U00841,2026-04-11,Canada,Free,Social,Desktop
+U00842,2026-08-24,India,Free,Organic,Desktop
+U00843,2026-11-24,India,Free,Organic,Desktop
+U00844,2026-01-09,India,Free,Referral,Mobile
+U00845,2025-12-29,Singapore,Free,Organic,Desktop
+U00846,2025-12-28,India,Pro,Organic,Desktop
+U00847,2026-02-22,Canada,Enterprise,Referral,Mobile
+U00848,2026-01-14,Canada,Free,Organic,Desktop
+U00849,2026-10-23,United States,Free,Organic,Desktop
+U00850,2026-08-05,United States,Pro,Paid,Desktop
+U00851,2026-12-20,United Kingdom,Enterprise,Referral,Desktop
+U00852,2026-10-16,United States,Pro,Paid,Mobile
+U00853,2026-12-14,United Kingdom,Free,Referral,Desktop
+U00854,2026-03-24,United Kingdom,Free,Referral,Desktop
+U00855,2026-04-11,India,Free,Organic,Desktop
+U00856,2026-11-02,United States,Pro,Paid,Desktop
+U00857,2026-03-26,Germany,Free,Organic,Mobile
+U00858,2026-01-16,United Kingdom,Free,Organic,Mobile
+U00859,2026-08-28,Canada,Free,Paid,Desktop
+U00860,2026-10-16,United States,Free,Paid,Desktop
+U00861,2026-12-16,United Kingdom,Free,Referral,Desktop
+U00862,2026-12-01,United States,Free,Organic,Desktop
+U00863,2026-02-09,Canada,Free,Organic,Desktop
+U00864,2026-10-05,United States,Pro,Referral,Tablet
+U00865,2026-11-01,Singapore,Pro,Paid,Desktop
+U00866,2026-09-08,United States,Free,Referral,Desktop
+U00867,2026-10-23,India,Pro,Organic,Desktop
+U00868,2026-10-29,United States,Pro,Organic,Mobile
+U00869,2026-06-08,India,Free,Referral,Desktop
+U00870,2026-01-10,United Kingdom,Free,Paid,Tablet
+U00871,2026-06-11,United Kingdom,Free,Organic,Desktop
+U00872,2026-03-10,United States,Free,Organic,Mobile
+U00873,2026-02-06,United States,Free,Organic,Mobile
+U00874,2026-02-10,United States,Free,Organic,Desktop
+U00875,2026-09-08,Singapore,Free,Referral,Desktop
+U00876,2026-06-29,United Kingdom,Free,Organic,Desktop
+U00877,2026-07-12,United States,Free,Referral,Mobile
+U00878,2026-09-25,Singapore,Free,Paid,Mobile
+U00879,2026-07-15,United States,Pro,Social,Desktop
+U00880,2026-08-14,United Kingdom,Free,Social,Desktop
+U00881,2026-01-27,Canada,Free,Organic,Desktop
+U00882,2026-11-03,Australia,Free,Organic,Desktop
+U00883,2026-06-09,Canada,Pro,Organic,Mobile
+U00884,2026-02-21,United Kingdom,Enterprise,Paid,Desktop
+U00885,2026-10-20,Singapore,Free,Organic,Desktop
+U00886,2026-09-21,United States,Free,Organic,Mobile
+U00887,2026-01-15,Singapore,Free,Organic,Mobile
+U00888,2026-03-07,Australia,Free,Organic,Mobile
+U00889,2026-01-01,Australia,Pro,Paid,Desktop
+U00890,2026-04-05,United States,Free,Paid,Mobile
+U00891,2026-02-01,United States,Enterprise,Referral,Desktop
+U00892,2026-09-12,India,Free,Social,Desktop
+U00893,2026-07-06,India,Free,Organic,Desktop
+U00894,2026-12-20,India,Pro,Organic,Mobile
+U00895,2026-09-27,Australia,Free,Organic,Desktop
+U00896,2026-08-07,India,Pro,Paid,Mobile
+U00897,2026-07-01,United States,Free,Referral,Mobile
+U00898,2026-01-15,United Kingdom,Pro,Organic,Mobile
+U00899,2026-01-21,United States,Free,Social,Mobile
+U00900,2026-08-09,United States,Free,Organic,Tablet
+U00901,2025-12-28,United States,Pro,Organic,Desktop
+U00902,2026-01-11,Germany,Free,Referral,Desktop
+U00903,2026-03-17,Canada,Free,Social,Mobile
+U00904,2026-11-15,India,Pro,Paid,Desktop
+U00905,2026-06-12,United Kingdom,Free,Social,Desktop
+U00906,2026-09-12,India,Pro,Organic,Mobile
+U00907,2026-05-26,Germany,Free,Referral,Desktop
+U00908,2026-02-28,Australia,Free,Paid,Mobile
+U00909,2026-05-11,India,Free,Referral,Desktop
+U00910,2026-01-29,Germany,Free,Organic,Mobile
+U00911,2026-10-04,India,Enterprise,Social,Desktop
+U00912,2026-03-04,India,Free,Organic,Mobile
+U00913,2026-05-13,Australia,Free,Referral,Mobile
+U00914,2026-12-20,United Kingdom,Free,Social,Desktop
+U00915,2026-07-31,United Kingdom,Free,Social,Desktop
+U00916,2026-06-12,United States,Free,Social,Desktop
+U00917,2026-07-13,India,Pro,Social,Desktop
+U00918,2026-10-09,India,Pro,Organic,Desktop
+U00919,2026-03-30,India,Pro,Social,Desktop
+U00920,2026-08-16,United Kingdom,Free,Referral,Mobile
+U00921,2026-11-11,United States,Free,Paid,Desktop
+U00922,2026-07-24,Australia,Free,Organic,Desktop
+U00923,2026-06-08,United States,Pro,Paid,Desktop
+U00924,2026-02-18,Australia,Free,Referral,Desktop
+U00925,2026-03-27,United States,Free,Paid,Desktop
+U00926,2026-12-08,India,Free,Organic,Tablet
+U00927,2026-07-13,India,Pro,Organic,Mobile
+U00928,2026-04-16,Germany,Pro,Referral,Desktop
+U00929,2026-05-29,United States,Pro,Organic,Mobile
+U00930,2026-07-26,Australia,Free,Paid,Desktop
+U00931,2026-07-11,India,Enterprise,Organic,Desktop
+U00932,2026-09-09,India,Free,Referral,Mobile
+U00933,2026-03-31,India,Free,Organic,Desktop
+U00934,2026-08-21,United States,Free,Organic,Desktop
+U00935,2026-06-07,India,Free,Referral,Mobile
+U00936,2026-12-06,United States,Free,Organic,Desktop
+U00937,2026-02-22,United States,Free,Organic,Desktop
+U00938,2026-02-19,India,Free,Organic,Desktop
+U00939,2026-06-13,India,Pro,Organic,Mobile
+U00940,2026-07-01,United States,Pro,Referral,Mobile
+U00941,2026-09-05,United States,Pro,Organic,Mobile
+U00942,2026-05-23,United States,Free,Organic,Desktop
+U00943,2026-11-26,United States,Free,Paid,Mobile
+U00944,2026-06-18,India,Pro,Referral,Desktop
+U00945,2026-02-12,United States,Free,Referral,Desktop
+U00946,2026-02-08,Australia,Free,Organic,Desktop
+U00947,2026-12-18,United States,Free,Social,Mobile
+U00948,2026-02-14,United States,Pro,Referral,Desktop
+U00949,2026-12-08,Australia,Free,Organic,Mobile
+U00950,2026-04-07,United States,Pro,Social,Desktop
+U00951,2026-01-30,United Kingdom,Free,Paid,Desktop
+U00952,2026-04-17,Singapore,Free,Referral,Tablet
+U00953,2026-08-08,Singapore,Free,Social,Mobile
+U00954,2026-06-01,Canada,Free,Organic,Desktop
+U00955,2026-10-10,United States,Free,Paid,Mobile
+U00956,2026-08-07,India,Free,Paid,Desktop
+U00957,2026-05-22,Singapore,Free,Organic,Mobile
+U00958,2026-08-16,Singapore,Free,Organic,Desktop
+U00959,2026-12-17,United States,Pro,Organic,Desktop
+U00960,2026-05-26,United Kingdom,Free,Social,Desktop
+U00961,2026-02-21,United States,Free,Organic,Desktop
+U00962,2026-05-25,United States,Free,Organic,Desktop
+U00963,2026-10-30,Canada,Free,Paid,Desktop
+U00964,2026-03-16,United States,Free,Paid,Tablet
+U00965,2026-12-09,United States,Pro,Organic,Desktop
+U00966,2026-07-30,United States,Free,Paid,Desktop
+U00967,2026-08-04,India,Pro,Referral,Desktop
+U00968,2026-04-22,United States,Free,Paid,Mobile
+U00969,2026-11-28,United Kingdom,Free,Organic,Desktop
+U00970,2026-01-09,United States,Pro,Organic,Desktop
+U00971,2026-04-15,Singapore,Free,Referral,Mobile
+U00972,2026-05-29,United States,Free,Organic,Desktop
+U00973,2026-06-19,India,Free,Referral,Tablet
+U00974,2026-06-18,United States,Enterprise,Organic,Desktop
+U00975,2026-02-19,United States,Enterprise,Paid,Mobile
+U00976,2026-03-19,United States,Free,Social,Desktop
+U00977,2026-01-30,United States,Pro,Paid,Mobile
+U00978,2026-07-24,United States,Free,Social,Mobile
+U00979,2026-05-04,India,Free,Social,Desktop
+U00980,2026-07-22,India,Pro,Referral,Desktop
+U00981,2026-07-30,United States,Free,Organic,Desktop
+U00982,2026-09-09,United Kingdom,Free,Social,Desktop
+U00983,2026-07-15,India,Pro,Social,Tablet
+U00984,2026-08-21,United States,Free,Social,Desktop
+U00985,2026-07-29,United Kingdom,Pro,Paid,Mobile
+U00986,2026-08-22,United States,Free,Organic,Tablet
+U00987,2026-08-09,United States,Free,Social,Mobile
+U00988,2026-04-21,United Kingdom,Free,Social,Mobile
+U00989,2026-03-27,Singapore,Enterprise,Paid,Desktop
+U00990,2026-10-11,Singapore,Free,Social,Desktop
+U00991,2026-05-01,Singapore,Free,Referral,Desktop
+U00992,2026-07-15,United Kingdom,Pro,Social,Desktop
+U00993,2026-03-09,United States,Enterprise,Organic,Desktop
+U00994,2026-06-02,United States,Pro,Social,Desktop
+U00995,2026-07-08,United States,Free,Organic,Desktop
+U00996,2026-08-13,United States,Free,Organic,Desktop
+U00997,2026-07-07,United States,Free,Organic,Desktop
+U00998,2026-05-08,United Kingdom,Pro,Referral,Desktop
+U00999,2026-12-14,United States,Pro,Organic,Desktop
+U01000,2026-07-02,United States,Pro,Social,Desktop
+U01001,2026-10-18,Canada,Free,Referral,Mobile
+U01002,2026-09-22,United Kingdom,Free,Social,Mobile
+U01003,2026-07-19,Australia,Free,Organic,Desktop
+U01004,2026-11-16,United States,Free,Organic,Desktop
+U01005,2026-02-11,India,Free,Paid,Desktop
+U01006,2026-11-29,United States,Free,Paid,Desktop
+U01007,2026-11-03,India,Pro,Referral,Desktop
+U01008,2026-06-29,United States,Pro,Paid,Tablet
+U01009,2026-09-21,United States,Pro,Paid,Desktop
+U01010,2026-07-05,India,Pro,Referral,Desktop
+U01011,2026-04-04,United States,Pro,Social,Mobile
+U01012,2026-10-15,United States,Pro,Paid,Desktop
+U01013,2026-03-27,Australia,Free,Paid,Desktop
+U01014,2026-04-21,United States,Free,Organic,Desktop
+U01015,2026-07-05,India,Free,Organic,Tablet
+U01016,2026-10-29,India,Free,Organic,Desktop
+U01017,2026-05-16,United States,Free,Paid,Mobile
+U01018,2026-06-25,United Kingdom,Pro,Paid,Mobile
+U01019,2026-01-11,United States,Pro,Organic,Desktop
+U01020,2026-02-07,Canada,Enterprise,Referral,Mobile
+U01021,2026-01-16,United States,Enterprise,Organic,Desktop
+U01022,2026-01-22,United States,Pro,Organic,Desktop
+U01023,2026-11-09,United States,Free,Social,Desktop
+U01024,2026-10-31,Australia,Pro,Referral,Tablet
+U01025,2026-10-23,Germany,Pro,Organic,Desktop
+U01026,2026-01-16,Singapore,Pro,Referral,Desktop
+U01027,2026-01-24,India,Free,Organic,Tablet
+U01028,2026-04-08,India,Free,Paid,Desktop
+U01029,2026-07-21,India,Pro,Social,Mobile
+U01030,2026-04-28,Australia,Free,Referral,Mobile
+U01031,2026-06-23,India,Free,Referral,Desktop
+U01032,2026-02-28,United Kingdom,Free,Organic,Mobile
+U01033,2026-09-20,India,Free,Referral,Mobile
+U01034,2026-04-20,India,Free,Organic,Desktop
+U01035,2026-01-20,United States,Enterprise,Organic,Tablet
+U01036,2026-09-24,United Kingdom,Pro,Social,Tablet
+U01037,2026-11-22,United States,Pro,Referral,Mobile
+U01038,2026-01-01,Australia,Free,Referral,Mobile
+U01039,2026-06-04,United Kingdom,Free,Organic,Desktop
+U01040,2026-10-25,Germany,Free,Paid,Desktop
+U01041,2026-09-11,United Kingdom,Free,Organic,Desktop
+U01042,2026-11-05,Germany,Free,Referral,Desktop
+U01043,2026-05-27,United States,Pro,Paid,Mobile
+U01044,2026-05-12,Australia,Enterprise,Referral,Mobile
+U01045,2026-09-12,India,Free,Social,Desktop
+U01046,2026-02-21,United States,Free,Organic,Desktop
+U01047,2026-03-24,United States,Free,Paid,Mobile
+U01048,2026-08-03,United States,Free,Social,Desktop
+U01049,2026-08-28,United Kingdom,Free,Referral,Tablet
+U01050,2026-02-08,Canada,Free,Paid,Mobile
+U01051,2026-07-01,Singapore,Free,Organic,Desktop
+U01052,2026-05-09,India,Free,Paid,Desktop
+U01053,2026-06-28,India,Pro,Social,Mobile
+U01054,2026-12-12,United Kingdom,Free,Paid,Desktop
+U01055,2026-01-24,Germany,Free,Social,Mobile
+U01056,2026-12-26,Australia,Free,Referral,Desktop
+U01057,2026-06-09,United States,Free,Referral,Desktop
+U01058,2026-10-05,Singapore,Free,Organic,Desktop
+U01059,2026-05-31,United Kingdom,Pro,Paid,Mobile
+U01060,2026-04-19,Germany,Pro,Social,Tablet
+U01061,2026-10-05,Singapore,Free,Referral,Mobile
+U01062,2026-09-04,Canada,Free,Organic,Desktop
+U01063,2026-02-17,United States,Free,Referral,Mobile
+U01064,2026-09-11,India,Free,Paid,Desktop
+U01065,2026-09-28,United States,Free,Social,Desktop
+U01066,2026-05-17,Germany,Pro,Organic,Tablet
+U01067,2026-11-30,United States,Free,Organic,Desktop
+U01068,2026-08-18,Canada,Free,Referral,Tablet
+U01069,2026-04-28,Australia,Free,Organic,Desktop
+U01070,2025-12-30,United States,Free,Social,Desktop
+U01071,2026-08-31,United Kingdom,Pro,Referral,Desktop
+U01072,2026-03-13,India,Free,Referral,Mobile
+U01073,2026-09-29,United Kingdom,Free,Organic,Desktop
+U01074,2026-07-07,United States,Free,Referral,Mobile
+U01075,2026-06-15,United States,Pro,Social,Desktop
+U01076,2026-02-24,United Kingdom,Free,Referral,Mobile
+U01077,2026-09-13,India,Free,Organic,Desktop
+U01078,2026-02-25,India,Free,Organic,Desktop
+U01079,2026-05-28,United States,Free,Social,Mobile
+U01080,2026-10-29,United Kingdom,Pro,Social,Mobile
+U01081,2026-11-28,United Kingdom,Free,Organic,Desktop
+U01082,2026-12-24,United States,Free,Referral,Desktop
+U01083,2026-12-12,Canada,Free,Organic,Desktop
+U01084,2026-07-18,United States,Free,Referral,Tablet
+U01085,2026-03-10,India,Free,Organic,Mobile
+U01086,2026-10-30,Australia,Pro,Paid,Mobile
+U01087,2026-10-16,India,Free,Social,Mobile
+U01088,2026-12-24,India,Free,Organic,Mobile
+U01089,2026-08-22,United States,Free,Referral,Desktop
+U01090,2026-02-16,United States,Pro,Organic,Desktop
+U01091,2026-06-29,United States,Free,Organic,Mobile
+U01092,2026-06-09,Germany,Free,Organic,Desktop
+U01093,2026-10-31,Australia,Free,Organic,Desktop
+U01094,2026-05-19,United States,Free,Social,Mobile
+U01095,2026-04-26,United States,Enterprise,Organic,Mobile
+U01096,2026-01-25,United States,Free,Social,Mobile
+U01097,2026-10-28,India,Free,Organic,Desktop
+U01098,2026-09-29,India,Free,Referral,Tablet
+U01099,2026-01-11,Canada,Free,Referral,Desktop
+U01100,2026-06-03,Australia,Free,Social,Desktop
+U01101,2026-06-20,United States,Free,Organic,Tablet
+U01102,2026-06-16,India,Free,Organic,Mobile
+U01103,2026-11-28,India,Pro,Paid,Tablet
+U01104,2026-02-20,United States,Pro,Paid,Mobile
+U01105,2026-04-18,Australia,Free,Paid,Mobile
+U01106,2026-03-03,United States,Enterprise,Organic,Desktop
+U01107,2026-03-26,Canada,Enterprise,Organic,Desktop
+U01108,2026-11-23,Canada,Free,Paid,Tablet
+U01109,2026-12-06,Australia,Free,Referral,Mobile
+U01110,2026-01-12,India,Free,Referral,Desktop
+U01111,2026-08-15,United States,Free,Organic,Desktop
+U01112,2026-03-22,Germany,Free,Organic,Desktop
+U01113,2026-03-07,Germany,Free,Social,Desktop
+U01114,2026-04-12,India,Enterprise,Paid,Mobile
+U01115,2026-03-08,Germany,Free,Organic,Desktop
+U01116,2026-06-24,United States,Pro,Social,Desktop
+U01117,2026-12-26,India,Free,Referral,Tablet
+U01118,2026-07-29,Australia,Free,Organic,Desktop
+U01119,2026-09-17,United States,Pro,Organic,Desktop
+U01120,2026-06-25,India,Free,Paid,Desktop
+U01121,2026-01-01,Singapore,Free,Organic,Desktop
+U01122,2026-01-26,Germany,Free,Referral,Desktop
+U01123,2026-04-04,Australia,Pro,Paid,Desktop
+U01124,2026-03-26,United Kingdom,Free,Organic,Desktop
+U01125,2026-10-30,Singapore,Free,Social,Desktop
+U01126,2026-10-31,United States,Free,Organic,Desktop
+U01127,2026-11-04,India,Free,Referral,Desktop
+U01128,2026-08-17,India,Free,Paid,Tablet
+U01129,2026-07-18,Germany,Free,Referral,Desktop
+U01130,2026-08-21,Australia,Free,Referral,Desktop
+U01131,2026-05-24,Canada,Free,Referral,Mobile
+U01132,2026-08-29,India,Free,Social,Desktop
+U01133,2026-10-13,United Kingdom,Pro,Paid,Desktop
+U01134,2026-10-02,India,Free,Paid,Mobile
+U01135,2026-08-08,India,Free,Organic,Desktop
+U01136,2026-01-17,United States,Free,Referral,Desktop
+U01137,2026-09-18,India,Enterprise,Referral,Mobile
+U01138,2026-05-10,Australia,Free,Organic,Mobile
+U01139,2026-09-25,Canada,Free,Paid,Desktop
+U01140,2026-07-12,Germany,Free,Organic,Desktop
+U01141,2026-11-14,United Kingdom,Free,Organic,Desktop
+U01142,2026-04-29,India,Free,Organic,Mobile
+U01143,2026-12-02,United States,Free,Organic,Desktop
+U01144,2026-11-01,United Kingdom,Free,Organic,Desktop
+U01145,2026-04-27,India,Free,Referral,Desktop
+U01146,2026-06-21,United States,Pro,Referral,Tablet
+U01147,2026-07-09,United States,Pro,Organic,Desktop
+U01148,2026-10-04,Canada,Free,Organic,Desktop
+U01149,2026-09-05,United Kingdom,Pro,Paid,Desktop
+U01150,2026-11-03,United Kingdom,Pro,Organic,Mobile
+U01151,2026-05-11,United States,Pro,Referral,Desktop
+U01152,2026-06-29,India,Pro,Referral,Mobile
+U01153,2026-06-02,United Kingdom,Free,Referral,Desktop
+U01154,2026-11-24,India,Free,Social,Desktop
+U01155,2026-04-17,India,Free,Referral,Desktop
+U01156,2026-07-29,United States,Free,Social,Desktop
+U01157,2026-02-08,Australia,Free,Social,Desktop
+U01158,2026-11-03,United States,Free,Organic,Mobile
+U01159,2026-05-16,United Kingdom,Free,Organic,Desktop
+U01160,2026-04-30,United States,Enterprise,Organic,Mobile
+U01161,2026-07-28,India,Pro,Organic,Desktop
+U01162,2026-06-27,United States,Free,Referral,Desktop
+U01163,2026-11-02,Australia,Free,Organic,Desktop
+U01164,2026-07-09,United Kingdom,Free,Organic,Desktop
+U01165,2026-07-04,India,Pro,Organic,Desktop
+U01166,2026-02-03,United States,Pro,Paid,Tablet
+U01167,2026-01-04,United States,Free,Paid,Mobile
+U01168,2026-05-21,United Kingdom,Free,Social,Mobile
+U01169,2026-12-27,India,Free,Organic,Mobile
+U01170,2026-11-27,United Kingdom,Pro,Organic,Desktop
+U01171,2026-08-14,Singapore,Enterprise,Social,Desktop
+U01172,2026-08-14,Canada,Free,Paid,Desktop
+U01173,2026-05-19,Singapore,Free,Referral,Mobile
+U01174,2026-03-01,United States,Free,Referral,Desktop
+U01175,2025-12-30,Germany,Free,Organic,Desktop
+U01176,2026-04-30,India,Enterprise,Social,Mobile
+U01177,2026-04-21,India,Pro,Referral,Desktop
+U01178,2026-03-07,Singapore,Free,Referral,Mobile
+U01179,2026-03-31,India,Free,Referral,Desktop
+U01180,2026-01-05,Australia,Free,Organic,Mobile
+U01181,2026-08-06,Canada,Free,Organic,Mobile
+U01182,2026-12-01,United States,Free,Paid,Mobile
+U01183,2026-09-05,Canada,Pro,Referral,Desktop
+U01184,2026-06-09,India,Pro,Organic,Desktop
+U01185,2026-05-29,Australia,Free,Organic,Desktop
+U01186,2026-04-18,Germany,Pro,Social,Desktop
+U01187,2026-02-17,United States,Pro,Organic,Desktop
+U01188,2026-08-03,United States,Free,Referral,Desktop
+U01189,2026-07-22,United States,Free,Referral,Desktop
+U01190,2025-12-29,India,Free,Paid,Desktop
+U01191,2026-05-28,United States,Pro,Paid,Tablet
+U01192,2026-04-07,Canada,Free,Social,Desktop
+U01193,2026-02-27,India,Free,Organic,Desktop
+U01194,2026-09-10,Australia,Free,Social,Desktop
+U01195,2026-07-07,United States,Free,Social,Desktop
+U01196,2026-08-15,India,Free,Referral,Tablet
+U01197,2026-09-14,United States,Pro,Referral,Desktop
+U01198,2026-12-21,Australia,Free,Organic,Mobile
+U01199,2026-10-16,United States,Free,Referral,Mobile
+U01200,2026-08-11,United States,Enterprise,Organic,Mobile
+U01201,2026-11-13,United States,Free,Organic,Mobile
+U01202,2026-06-19,Germany,Free,Social,Mobile
+U01203,2026-12-22,United States,Free,Organic,Desktop
+U01204,2026-10-01,India,Free,Referral,Desktop
+U01205,2026-08-22,Canada,Free,Organic,Mobile
+U01206,2026-11-22,Germany,Pro,Organic,Desktop
+U01207,2026-07-03,United States,Free,Organic,Desktop
+U01208,2026-09-16,United States,Free,Organic,Desktop
+U01209,2026-04-10,United Kingdom,Free,Referral,Desktop
+U01210,2026-12-14,United States,Pro,Social,Desktop
+U01211,2026-08-12,Canada,Free,Referral,Desktop
+U01212,2026-10-09,United Kingdom,Pro,Social,Desktop
+U01213,2026-06-13,United Kingdom,Free,Paid,Desktop
+U01214,2026-11-09,United States,Free,Referral,Desktop
+U01215,2026-01-23,India,Free,Organic,Mobile
+U01216,2026-02-06,United States,Free,Organic,Desktop
+U01217,2026-06-30,Canada,Free,Social,Mobile
+U01218,2026-09-21,United States,Pro,Referral,Desktop
+U01219,2026-10-19,Singapore,Free,Referral,Desktop
+U01220,2026-06-06,Canada,Free,Paid,Mobile
+U01221,2026-08-21,United States,Free,Organic,Mobile
+U01222,2026-07-17,United States,Free,Paid,Mobile
+U01223,2026-12-13,United States,Free,Organic,Mobile
+U01224,2026-08-23,United States,Free,Social,Mobile
+U01225,2026-05-28,United States,Free,Organic,Mobile
+U01226,2026-12-16,Australia,Free,Organic,Mobile
+U01227,2026-02-04,India,Free,Paid,Mobile
+U01228,2026-12-22,United States,Free,Organic,Desktop
+U01229,2026-02-21,India,Free,Social,Desktop
+U01230,2026-04-11,United States,Free,Paid,Desktop
+U01231,2026-10-23,Singapore,Pro,Organic,Desktop
+U01232,2026-09-21,United States,Free,Organic,Mobile
+U01233,2026-12-17,Canada,Pro,Social,Desktop
+U01234,2026-09-27,Germany,Free,Referral,Desktop
+U01235,2026-08-17,United States,Free,Social,Mobile
+U01236,2026-05-02,United States,Free,Organic,Desktop
+U01237,2025-12-28,United Kingdom,Free,Social,Mobile
+U01238,2026-02-10,Australia,Pro,Referral,Desktop
+U01239,2026-04-14,India,Pro,Paid,Desktop
+U01240,2026-01-10,India,Free,Organic,Desktop
+U01241,2026-06-30,Germany,Free,Organic,Desktop
+U01242,2026-10-07,Germany,Free,Social,Desktop
+U01243,2026-12-14,India,Free,Social,Desktop
+U01244,2026-06-24,India,Pro,Organic,Desktop
+U01245,2026-11-12,Canada,Free,Social,Desktop
+U01246,2026-12-22,United States,Free,Organic,Mobile
+U01247,2026-11-06,Australia,Enterprise,Organic,Desktop
+U01248,2026-06-15,United States,Enterprise,Organic,Desktop
+U01249,2026-04-25,United States,Free,Organic,Desktop
+U01250,2026-12-19,Germany,Free,Organic,Tablet
+U01251,2026-03-25,United States,Pro,Organic,Mobile
+U01252,2026-05-26,United States,Free,Organic,Tablet
+U01253,2026-01-23,United States,Free,Paid,Mobile
+U01254,2026-10-13,India,Free,Paid,Desktop
+U01255,2026-08-21,Australia,Pro,Paid,Mobile
+U01256,2026-01-27,United States,Pro,Organic,Desktop
+U01257,2026-03-18,United States,Pro,Paid,Mobile
+U01258,2026-07-18,United Kingdom,Free,Organic,Desktop
+U01259,2026-07-12,Singapore,Free,Paid,Desktop
+U01260,2026-10-16,United States,Free,Referral,Mobile
+U01261,2026-04-03,Singapore,Pro,Organic,Mobile
+U01262,2026-11-30,Australia,Free,Organic,Tablet
+U01263,2026-06-07,United States,Free,Paid,Desktop
+U01264,2026-10-24,Germany,Pro,Social,Desktop
+U01265,2026-03-24,Canada,Free,Paid,Desktop
+U01266,2026-01-09,India,Pro,Social,Desktop
+U01267,2026-01-16,United Kingdom,Free,Social,Desktop
+U01268,2026-05-12,Germany,Pro,Organic,Desktop
+U01269,2026-12-10,Germany,Free,Paid,Mobile
+U01270,2026-01-13,Germany,Free,Organic,Desktop
+U01271,2026-05-11,Singapore,Free,Referral,Mobile
+U01272,2026-02-04,India,Free,Organic,Mobile
+U01273,2026-12-02,Germany,Free,Social,Mobile
+U01274,2026-08-31,Australia,Free,Paid,Desktop
+U01275,2026-10-02,United States,Free,Organic,Desktop
+U01276,2026-09-14,United States,Pro,Organic,Desktop
+U01277,2026-08-24,United Kingdom,Free,Referral,Mobile
+U01278,2026-10-06,Australia,Pro,Paid,Desktop
+U01279,2025-12-29,United States,Pro,Social,Desktop
+U01280,2026-11-08,Canada,Free,Organic,Tablet
+U01281,2026-09-23,United States,Pro,Referral,Mobile
+U01282,2026-09-23,United Kingdom,Free,Referral,Mobile
+U01283,2026-05-19,India,Free,Organic,Desktop
+U01284,2026-10-16,United States,Free,Referral,Tablet
+U01285,2026-05-15,Australia,Pro,Organic,Desktop
+U01286,2026-01-13,United States,Free,Organic,Desktop
+U01287,2026-11-24,Australia,Free,Referral,Mobile
+U01288,2026-03-22,United States,Enterprise,Social,Mobile
+U01289,2026-02-02,Singapore,Free,Organic,Desktop
+U01290,2026-08-11,India,Pro,Organic,Desktop
+U01291,2026-03-22,United States,Pro,Paid,Desktop
+U01292,2026-11-06,United States,Pro,Social,Mobile
+U01293,2026-06-07,United States,Pro,Referral,Mobile
+U01294,2025-12-28,India,Enterprise,Organic,Desktop
+U01295,2026-12-10,Germany,Free,Paid,Desktop
+U01296,2026-07-03,United Kingdom,Pro,Referral,Mobile
+U01297,2026-04-02,United Kingdom,Pro,Paid,Mobile
+U01298,2026-08-31,India,Free,Organic,Desktop
+U01299,2026-07-09,India,Free,Organic,Desktop
+U01300,2026-01-06,Canada,Enterprise,Organic,Tablet
+U01301,2026-10-01,India,Free,Paid,Desktop
+U01302,2026-05-22,Canada,Free,Organic,Desktop
+U01303,2026-09-09,Singapore,Free,Organic,Mobile
+U01304,2026-11-19,United Kingdom,Free,Referral,Desktop
+U01305,2026-08-07,United States,Pro,Paid,Mobile
+U01306,2026-08-29,United States,Free,Organic,Mobile
+U01307,2026-03-30,India,Pro,Paid,Desktop
+U01308,2026-03-23,United States,Pro,Paid,Desktop
+U01309,2026-05-27,Singapore,Free,Organic,Mobile
+U01310,2026-11-04,India,Pro,Social,Desktop
+U01311,2026-07-06,India,Free,Social,Desktop
+U01312,2026-05-03,Germany,Pro,Organic,Desktop
+U01313,2026-10-08,United States,Enterprise,Organic,Desktop
+U01314,2026-11-04,Germany,Free,Organic,Tablet
+U01315,2026-11-22,United States,Pro,Organic,Mobile
+U01316,2026-04-15,India,Free,Referral,Mobile
+U01317,2026-09-12,Singapore,Free,Social,Desktop
+U01318,2026-07-31,Germany,Pro,Social,Desktop
+U01319,2026-06-09,Australia,Free,Organic,Tablet
+U01320,2026-05-21,United Kingdom,Free,Referral,Desktop
+U01321,2026-02-06,Germany,Free,Organic,Mobile
+U01322,2026-04-06,India,Free,Referral,Desktop
+U01323,2026-07-16,India,Pro,Organic,Desktop
+U01324,2026-11-16,United States,Free,Social,Desktop
+U01325,2026-11-09,United States,Free,Social,Desktop
+U01326,2026-03-05,India,Free,Organic,Desktop
+U01327,2026-09-01,United States,Pro,Paid,Desktop
+U01328,2026-01-27,Canada,Free,Referral,Desktop
+U01329,2026-08-31,Australia,Free,Paid,Desktop
+U01330,2026-05-01,Australia,Free,Referral,Mobile
+U01331,2026-06-09,United States,Free,Organic,Desktop
+U01332,2026-09-15,Singapore,Enterprise,Referral,Mobile
+U01333,2026-05-31,United States,Free,Organic,Desktop
+U01334,2026-10-18,India,Free,Referral,Desktop
+U01335,2026-07-10,Australia,Pro,Organic,Desktop
+U01336,2026-12-27,United States,Free,Paid,Tablet
+U01337,2026-08-17,United States,Free,Paid,Mobile
+U01338,2026-04-14,United States,Free,Organic,Tablet
+U01339,2026-10-06,India,Free,Referral,Desktop
+U01340,2026-05-25,Germany,Pro,Paid,Mobile
+U01341,2026-07-10,United States,Pro,Organic,Mobile
+U01342,2026-02-15,United States,Pro,Referral,Tablet
+U01343,2026-02-08,India,Pro,Paid,Desktop
+U01344,2026-07-25,United States,Free,Organic,Tablet
+U01345,2026-03-05,Canada,Free,Paid,Desktop
+U01346,2026-12-27,Singapore,Free,Referral,Mobile
+U01347,2026-11-05,Germany,Enterprise,Referral,Desktop
+U01348,2026-09-09,Australia,Pro,Organic,Desktop
+U01349,2026-09-21,India,Free,Organic,Desktop
+U01350,2026-08-01,Australia,Pro,Organic,Mobile
+U01351,2026-01-18,United States,Pro,Social,Desktop
+U01352,2026-05-19,United States,Pro,Social,Desktop
+U01353,2026-06-26,India,Pro,Paid,Desktop
+U01354,2026-11-26,United States,Free,Organic,Mobile
+U01355,2026-03-17,Australia,Free,Referral,Desktop
+U01356,2026-06-26,Canada,Free,Paid,Mobile
+U01357,2026-05-01,Singapore,Free,Paid,Desktop
+U01358,2026-02-14,United States,Enterprise,Organic,Mobile
+U01359,2026-02-02,India,Free,Social,Mobile
+U01360,2026-05-09,Canada,Free,Organic,Mobile
+U01361,2026-01-26,United States,Free,Organic,Mobile
+U01362,2026-01-20,India,Free,Social,Desktop
+U01363,2026-05-04,India,Free,Referral,Desktop
+U01364,2026-03-10,Singapore,Free,Organic,Mobile
+U01365,2026-07-18,Canada,Pro,Referral,Desktop
+U01366,2026-01-02,United States,Free,Social,Desktop
+U01367,2026-04-16,India,Free,Organic,Mobile
+U01368,2026-06-10,India,Free,Paid,Desktop
+U01369,2026-12-14,United States,Free,Organic,Desktop
+U01370,2026-08-16,United Kingdom,Pro,Organic,Tablet
+U01371,2026-11-14,United States,Pro,Referral,Desktop
+U01372,2026-05-01,United States,Free,Referral,Desktop
+U01373,2026-06-09,India,Enterprise,Organic,Desktop
+U01374,2026-05-29,United States,Pro,Referral,Desktop
+U01375,2026-11-16,India,Free,Referral,Mobile
+U01376,2026-12-13,United States,Free,Referral,Mobile
+U01377,2026-12-14,Canada,Free,Paid,Desktop
+U01378,2026-09-28,United States,Pro,Paid,Desktop
+U01379,2026-06-29,Australia,Free,Referral,Desktop
+U01380,2026-07-12,United States,Free,Referral,Desktop
+U01381,2026-12-20,India,Pro,Referral,Mobile
+U01382,2026-04-10,United States,Pro,Referral,Mobile
+U01383,2026-05-02,United States,Pro,Organic,Desktop
+U01384,2026-11-20,India,Pro,Organic,Mobile
+U01385,2026-05-17,Australia,Free,Organic,Mobile
+U01386,2026-03-23,Australia,Pro,Organic,Desktop
+U01387,2026-07-20,United States,Free,Social,Mobile
+U01388,2026-04-25,United States,Free,Referral,Mobile
+U01389,2026-11-18,Canada,Enterprise,Referral,Desktop
+U01390,2026-11-24,India,Free,Referral,Desktop
+U01391,2026-04-17,United States,Free,Paid,Mobile
+U01392,2026-07-08,Germany,Free,Referral,Tablet
+U01393,2026-12-22,India,Free,Referral,Desktop
+U01394,2026-09-24,India,Free,Paid,Desktop
+U01395,2026-03-15,United Kingdom,Free,Organic,Mobile
+U01396,2026-07-31,United Kingdom,Pro,Referral,Desktop
+U01397,2026-08-10,United States,Pro,Referral,Desktop
+U01398,2026-08-23,Germany,Free,Paid,Desktop
+U01399,2026-01-05,United States,Free,Social,Mobile
+U01400,2026-04-15,Germany,Pro,Paid,Mobile
+U01401,2026-11-04,Germany,Free,Referral,Tablet
+U01402,2026-03-25,Canada,Free,Organic,Desktop
+U01403,2026-04-15,United States,Free,Referral,Desktop
+U01404,2026-04-24,United States,Free,Paid,Desktop
+U01405,2026-03-01,United Kingdom,Free,Social,Desktop
+U01406,2026-02-21,India,Pro,Paid,Desktop
+U01407,2026-05-03,Australia,Enterprise,Organic,Mobile
+U01408,2026-11-11,United Kingdom,Free,Paid,Mobile
+U01409,2025-12-27,Australia,Free,Social,Mobile
+U01410,2026-04-09,United States,Free,Paid,Desktop
+U01411,2026-01-18,United Kingdom,Free,Paid,Desktop
+U01412,2026-07-20,United States,Pro,Referral,Desktop
+U01413,2026-03-28,Canada,Free,Referral,Desktop
+U01414,2026-10-12,United States,Enterprise,Organic,Desktop
+U01415,2026-07-29,United States,Free,Organic,Desktop
+U01416,2026-10-09,Germany,Free,Paid,Tablet
+U01417,2026-08-16,India,Free,Social,Desktop
+U01418,2026-06-05,United States,Free,Social,Desktop
+U01419,2026-11-07,United States,Pro,Organic,Desktop
+U01420,2026-06-19,India,Pro,Organic,Mobile
+U01421,2026-12-09,United States,Free,Organic,Desktop
+U01422,2026-12-26,United States,Free,Paid,Desktop
+U01423,2026-07-30,India,Pro,Paid,Desktop
+U01424,2026-08-30,United States,Pro,Social,Desktop
+U01425,2026-03-30,India,Free,Organic,Mobile
+U01426,2026-10-21,United Kingdom,Free,Referral,Desktop
+U01427,2026-08-29,United States,Free,Paid,Desktop
+U01428,2026-11-22,United States,Free,Organic,Mobile
+U01429,2026-04-03,United States,Free,Social,Desktop
+U01430,2026-10-11,United States,Free,Referral,Mobile
+U01431,2026-06-17,United States,Free,Organic,Desktop
+U01432,2026-03-04,Australia,Free,Organic,Mobile
+U01433,2026-02-27,Australia,Free,Social,Desktop
+U01434,2026-07-20,United Kingdom,Pro,Referral,Desktop
+U01435,2026-04-22,India,Free,Paid,Desktop
+U01436,2026-02-02,India,Free,Paid,Tablet
+U01437,2026-06-01,Germany,Free,Referral,Desktop
+U01438,2026-08-22,United States,Free,Paid,Mobile
+U01439,2026-04-22,United States,Pro,Social,Mobile
+U01440,2026-12-11,United States,Free,Organic,Desktop
+U01441,2026-10-08,United States,Free,Paid,Desktop
+U01442,2026-07-02,United States,Pro,Organic,Desktop
+U01443,2026-12-04,Australia,Pro,Organic,Tablet
+U01444,2026-06-03,Australia,Pro,Referral,Mobile
+U01445,2026-02-16,United States,Free,Social,Desktop
+U01446,2026-01-09,United Kingdom,Free,Organic,Desktop
+U01447,2026-12-05,United Kingdom,Pro,Referral,Mobile
+U01448,2026-12-13,India,Free,Paid,Desktop
+U01449,2026-09-23,India,Pro,Organic,Desktop
+U01450,2026-02-02,United States,Pro,Paid,Desktop
+U01451,2026-04-13,Australia,Free,Social,Desktop
+U01452,2026-01-11,Singapore,Free,Organic,Mobile
+U01453,2026-01-14,India,Free,Organic,Mobile
+U01454,2026-03-27,India,Free,Social,Desktop
+U01455,2026-07-24,India,Pro,Organic,Desktop
+U01456,2026-01-19,United States,Pro,Organic,Mobile
+U01457,2026-12-22,United States,Free,Social,Desktop
+U01458,2026-06-11,India,Pro,Social,Desktop
+U01459,2026-04-02,United States,Free,Paid,Desktop
+U01460,2026-07-03,Germany,Pro,Referral,Mobile
+U01461,2026-10-12,United Kingdom,Free,Social,Tablet
+U01462,2026-04-20,United Kingdom,Pro,Paid,Mobile
+U01463,2026-01-13,United States,Pro,Paid,Desktop
+U01464,2026-01-14,Singapore,Free,Paid,Mobile
+U01465,2026-11-03,United States,Free,Paid,Desktop
+U01466,2026-02-05,United States,Pro,Referral,Mobile
+U01467,2026-08-16,United States,Free,Organic,Desktop
+U01468,2026-05-16,India,Pro,Referral,Desktop
+U01469,2026-10-07,Singapore,Enterprise,Referral,Desktop
+U01470,2026-01-18,United States,Pro,Organic,Desktop
+U01471,2026-11-20,Australia,Free,Referral,Desktop
+U01472,2026-09-08,United States,Free,Paid,Desktop
+U01473,2026-06-09,India,Enterprise,Referral,Mobile
+U01474,2026-03-12,United States,Free,Organic,Mobile
+U01475,2026-12-19,India,Free,Organic,Desktop
+U01476,2026-04-16,India,Free,Organic,Desktop
+U01477,2026-06-24,India,Pro,Paid,Desktop
+U01478,2026-05-20,United States,Free,Referral,Desktop
+U01479,2026-03-21,Germany,Free,Organic,Desktop
+U01480,2026-05-28,Singapore,Free,Paid,Mobile
+U01481,2026-02-20,United Kingdom,Pro,Organic,Tablet
+U01482,2025-12-27,India,Free,Organic,Desktop
+U01483,2026-04-12,Germany,Pro,Paid,Mobile
+U01484,2026-02-06,United States,Pro,Referral,Mobile
+U01485,2026-05-27,Australia,Enterprise,Paid,Desktop
+U01486,2026-11-07,United States,Pro,Paid,Mobile
+U01487,2026-02-24,Germany,Free,Social,Desktop
+U01488,2025-12-27,United States,Pro,Organic,Desktop
+U01489,2026-02-05,United States,Free,Paid,Tablet
+U01490,2026-06-30,India,Enterprise,Paid,Mobile
+U01491,2026-04-06,India,Free,Organic,Desktop
+U01492,2026-06-24,Australia,Pro,Social,Desktop
+U01493,2026-01-06,Singapore,Pro,Referral,Tablet
+U01494,2026-04-27,United States,Free,Social,Desktop
+U01495,2026-05-26,United States,Pro,Referral,Mobile
+U01496,2026-06-02,United Kingdom,Free,Referral,Mobile
+U01497,2026-07-16,India,Free,Organic,Desktop
+U01498,2026-10-08,India,Free,Social,Mobile
+U01499,2026-06-16,Australia,Free,Referral,Mobile
+U01500,2026-10-30,Germany,Free,Organic,Mobile
+U01501,2026-07-08,United States,Pro,Organic,Desktop
+U01502,2026-04-01,United Kingdom,Free,Paid,Desktop
+U01503,2026-03-20,India,Free,Organic,Desktop
+U01504,2026-04-24,United Kingdom,Pro,Referral,Mobile
+U01505,2026-08-02,United States,Pro,Paid,Mobile
+U01506,2026-03-25,United Kingdom,Free,Organic,Mobile
+U01507,2026-11-26,United Kingdom,Enterprise,Referral,Desktop
+U01508,2026-06-20,United States,Free,Organic,Desktop
+U01509,2026-11-07,Germany,Free,Social,Desktop
+U01510,2026-09-03,United States,Free,Social,Mobile
+U01511,2026-04-28,India,Pro,Organic,Desktop
+U01512,2026-03-20,India,Free,Referral,Mobile
+U01513,2026-09-25,Australia,Free,Referral,Desktop
+U01514,2026-04-27,United States,Pro,Social,Desktop
+U01515,2026-03-27,United States,Free,Organic,Mobile
+U01516,2026-12-02,United States,Free,Referral,Desktop
+U01517,2026-06-21,United Kingdom,Pro,Social,Desktop
+U01518,2026-01-13,United States,Pro,Organic,Mobile
+U01519,2026-06-26,Germany,Free,Referral,Desktop
+U01520,2026-06-13,United States,Free,Organic,Tablet
+U01521,2026-11-08,United States,Enterprise,Referral,Mobile
+U01522,2026-09-13,United Kingdom,Free,Organic,Mobile
+U01523,2026-03-07,Germany,Free,Social,Desktop
+U01524,2026-02-20,Australia,Free,Referral,Desktop
+U01525,2026-08-04,Canada,Free,Organic,Mobile
+U01526,2026-01-13,India,Enterprise,Paid,Desktop
+U01527,2026-04-22,Canada,Free,Paid,Tablet
+U01528,2026-02-15,Canada,Free,Paid,Mobile
+U01529,2026-01-03,United States,Free,Paid,Desktop
+U01530,2026-11-28,India,Free,Organic,Desktop
+U01531,2026-01-28,Germany,Free,Referral,Mobile
+U01532,2025-12-30,United States,Enterprise,Organic,Desktop
+U01533,2026-12-03,India,Pro,Organic,Desktop
+U01534,2026-03-05,India,Free,Social,Mobile
+U01535,2026-10-21,India,Free,Paid,Desktop
+U01536,2026-01-07,United States,Free,Organic,Desktop
+U01537,2026-02-21,India,Free,Organic,Mobile
+U01538,2026-02-05,Australia,Free,Social,Mobile
+U01539,2026-09-11,United States,Free,Organic,Desktop
+U01540,2026-08-10,United Kingdom,Pro,Organic,Tablet
+U01541,2026-06-19,United States,Pro,Organic,Tablet
+U01542,2026-03-25,United States,Free,Organic,Desktop
+U01543,2026-01-28,Singapore,Pro,Organic,Desktop
+U01544,2026-07-23,India,Free,Social,Mobile
+U01545,2026-03-21,United Kingdom,Free,Organic,Desktop
+U01546,2026-07-31,United States,Pro,Referral,Mobile
+U01547,2026-09-04,Singapore,Free,Paid,Desktop
+U01548,2026-11-02,United States,Free,Referral,Desktop
+U01549,2026-06-25,Canada,Pro,Paid,Desktop
+U01550,2025-12-28,United States,Free,Paid,Desktop
+U01551,2026-04-08,United States,Pro,Referral,Tablet
+U01552,2026-11-04,Canada,Free,Referral,Desktop
+U01553,2026-07-10,United States,Pro,Paid,Tablet
+U01554,2026-08-10,Canada,Free,Paid,Desktop
+U01555,2026-06-12,United States,Free,Paid,Mobile
+U01556,2026-02-24,Canada,Free,Organic,Mobile
+U01557,2026-11-20,Germany,Pro,Paid,Desktop
+U01558,2026-10-05,Canada,Free,Paid,Desktop
+U01559,2026-12-26,United States,Pro,Organic,Mobile
+U01560,2026-11-05,Canada,Free,Social,Mobile
+U01561,2026-04-12,Singapore,Free,Organic,Desktop
+U01562,2026-03-30,United States,Free,Organic,Desktop
+U01563,2026-03-27,United States,Free,Social,Mobile
+U01564,2026-11-28,Germany,Enterprise,Organic,Desktop
+U01565,2026-07-18,United States,Free,Referral,Mobile
+U01566,2026-06-11,India,Pro,Organic,Desktop
+U01567,2026-12-16,Germany,Free,Social,Desktop
+U01568,2026-08-04,United States,Free,Referral,Mobile
+U01569,2026-11-24,India,Free,Paid,Desktop
+U01570,2026-12-22,India,Pro,Paid,Tablet
+U01571,2026-01-25,United States,Pro,Referral,Desktop
+U01572,2026-05-08,Australia,Free,Social,Desktop
+U01573,2026-09-21,United States,Free,Paid,Desktop
+U01574,2026-10-20,United Kingdom,Free,Referral,Desktop
+U01575,2026-02-19,Australia,Free,Social,Mobile
+U01576,2026-04-22,United States,Free,Referral,Mobile
+U01577,2026-07-15,Germany,Free,Organic,Mobile
+U01578,2026-10-15,United States,Pro,Organic,Desktop
+U01579,2026-02-06,India,Enterprise,Referral,Desktop
+U01580,2026-08-03,United States,Enterprise,Organic,Desktop
+U01581,2026-04-14,Canada,Pro,Referral,Mobile
+U01582,2026-03-16,Germany,Free,Organic,Desktop
+U01583,2026-07-03,Australia,Pro,Referral,Desktop
+U01584,2026-05-27,Singapore,Free,Organic,Desktop
+U01585,2026-08-16,Canada,Free,Paid,Desktop
+U01586,2026-04-22,Germany,Free,Organic,Mobile
+U01587,2026-10-24,India,Free,Organic,Mobile
+U01588,2026-01-24,Australia,Enterprise,Referral,Tablet
+U01589,2026-11-07,India,Pro,Referral,Desktop
+U01590,2026-01-06,Australia,Free,Referral,Desktop
+U01591,2026-09-22,United States,Free,Referral,Desktop
+U01592,2026-05-02,India,Pro,Organic,Mobile
+U01593,2026-05-16,Canada,Free,Social,Mobile
+U01594,2026-01-02,United States,Pro,Referral,Desktop
+U01595,2026-09-09,United States,Enterprise,Organic,Mobile
+U01596,2026-02-25,Singapore,Free,Paid,Desktop
+U01597,2026-08-25,United Kingdom,Free,Paid,Desktop
+U01598,2026-09-18,United States,Free,Referral,Desktop
+U01599,2026-11-01,United States,Free,Referral,Desktop
+U01600,2026-09-12,United Kingdom,Free,Referral,Mobile
+U01601,2026-04-16,India,Free,Referral,Mobile
+U01602,2026-09-23,Australia,Free,Organic,Mobile
+U01603,2026-10-25,Singapore,Free,Organic,Mobile
+U01604,2026-04-22,India,Free,Social,Mobile
+U01605,2026-02-10,Canada,Pro,Paid,Desktop
+U01606,2026-11-17,United States,Free,Referral,Desktop
+U01607,2026-02-19,Australia,Pro,Organic,Desktop
+U01608,2026-08-01,United States,Free,Paid,Tablet
+U01609,2026-03-23,United States,Free,Organic,Tablet
+U01610,2026-02-11,Singapore,Free,Organic,Mobile
+U01611,2026-10-07,Australia,Pro,Organic,Desktop
+U01612,2026-02-17,United States,Free,Paid,Desktop
+U01613,2026-08-29,Canada,Free,Referral,Mobile
+U01614,2026-09-06,United Kingdom,Free,Organic,Desktop
+U01615,2026-01-18,United States,Enterprise,Organic,Desktop
+U01616,2026-02-28,United States,Free,Referral,Desktop
+U01617,2026-10-13,United States,Free,Referral,Desktop
+U01618,2026-06-30,India,Pro,Paid,Mobile
+U01619,2026-02-09,United Kingdom,Free,Organic,Tablet
+U01620,2026-12-24,India,Free,Paid,Mobile
+U01621,2026-04-02,United States,Pro,Social,Desktop
+U01622,2025-12-28,Singapore,Free,Referral,Desktop
+U01623,2026-11-30,India,Free,Organic,Mobile
+U01624,2026-01-02,Australia,Free,Paid,Desktop
+U01625,2026-07-17,United States,Free,Organic,Desktop
+U01626,2026-12-25,India,Pro,Organic,Mobile
+U01627,2026-07-26,Australia,Free,Organic,Desktop
+U01628,2026-07-28,United States,Free,Social,Desktop
+U01629,2026-05-18,United States,Free,Referral,Mobile
+U01630,2026-02-11,United States,Pro,Social,Mobile
+U01631,2026-07-24,United States,Pro,Referral,Desktop
+U01632,2026-11-20,United Kingdom,Free,Referral,Desktop
+U01633,2026-01-29,United States,Pro,Organic,Tablet
+U01634,2026-11-14,United States,Free,Referral,Mobile
+U01635,2026-05-27,India,Pro,Organic,Mobile
+U01636,2026-07-11,United States,Free,Referral,Desktop
+U01637,2026-02-25,United States,Free,Organic,Tablet
+U01638,2026-08-11,Canada,Pro,Organic,Mobile
+U01639,2026-03-03,United States,Pro,Referral,Desktop
+U01640,2026-04-05,United States,Free,Organic,Desktop
+U01641,2026-09-17,United States,Free,Organic,Mobile
+U01642,2026-01-14,United States,Pro,Social,Mobile
+U01643,2026-06-08,India,Free,Organic,Mobile
+U01644,2026-08-01,United States,Free,Organic,Tablet
+U01645,2026-02-13,United States,Free,Organic,Mobile
+U01646,2026-04-13,Singapore,Free,Organic,Desktop
+U01647,2026-05-01,Australia,Free,Paid,Desktop
+U01648,2026-08-26,United States,Free,Organic,Mobile
+U01649,2026-12-19,United States,Pro,Referral,Desktop
+U01650,2026-10-29,United Kingdom,Free,Referral,Desktop
+U01651,2026-03-06,Australia,Pro,Organic,Mobile
+U01652,2026-01-02,Germany,Enterprise,Social,Desktop
+U01653,2026-01-14,United States,Pro,Social,Mobile
+U01654,2026-08-02,United States,Free,Organic,Desktop
+U01655,2026-02-22,United Kingdom,Free,Organic,Desktop
+U01656,2026-03-21,Australia,Free,Organic,Desktop
+U01657,2026-11-02,Australia,Free,Organic,Mobile
+U01658,2026-11-11,United States,Enterprise,Referral,Mobile
+U01659,2026-10-30,India,Pro,Referral,Desktop
+U01660,2026-03-29,United States,Free,Referral,Desktop
+U01661,2026-08-10,Canada,Free,Organic,Desktop
+U01662,2026-08-07,Australia,Pro,Organic,Mobile
+U01663,2026-03-04,United Kingdom,Free,Social,Tablet
+U01664,2026-07-17,United States,Pro,Social,Mobile
+U01665,2026-07-07,India,Free,Organic,Desktop
+U01666,2026-05-20,United Kingdom,Pro,Paid,Mobile
+U01667,2026-09-28,Germany,Pro,Referral,Desktop
+U01668,2026-09-01,United States,Free,Paid,Desktop
+U01669,2026-07-09,Australia,Free,Referral,Desktop
+U01670,2026-09-18,United States,Pro,Social,Desktop
+U01671,2026-10-02,United States,Free,Organic,Desktop
+U01672,2026-07-22,United States,Free,Organic,Mobile
+U01673,2026-04-03,United States,Free,Social,Desktop
+U01674,2026-09-30,United States,Free,Organic,Mobile
+U01675,2026-09-15,India,Pro,Organic,Tablet
+U01676,2026-12-21,United States,Free,Paid,Desktop
+U01677,2026-02-19,United States,Free,Paid,Desktop
+U01678,2026-05-29,United States,Pro,Paid,Mobile
+U01679,2026-11-30,United States,Free,Paid,Desktop
+U01680,2026-07-03,Australia,Free,Paid,Desktop
+U01681,2026-12-06,Singapore,Pro,Organic,Desktop
+U01682,2025-12-31,United States,Pro,Referral,Mobile
+U01683,2026-01-08,Germany,Free,Paid,Mobile
+U01684,2026-10-14,Canada,Pro,Social,Mobile
+U01685,2026-05-07,Singapore,Free,Organic,Mobile
+U01686,2026-07-05,United States,Free,Organic,Desktop
+U01687,2026-06-01,United States,Enterprise,Paid,Mobile
+U01688,2026-05-25,United Kingdom,Pro,Organic,Mobile
+U01689,2026-12-05,Australia,Free,Organic,Desktop
+U01690,2026-01-30,Canada,Free,Paid,Tablet
+U01691,2026-10-05,India,Free,Referral,Mobile
+U01692,2026-11-17,United States,Free,Organic,Desktop
+U01693,2026-08-24,Canada,Pro,Organic,Desktop
+U01694,2026-05-20,Australia,Pro,Organic,Desktop
+U01695,2026-02-23,United Kingdom,Free,Paid,Mobile
+U01696,2026-09-02,India,Free,Referral,Desktop
+U01697,2026-06-16,United Kingdom,Free,Organic,Desktop
+U01698,2026-02-19,India,Free,Organic,Mobile
+U01699,2026-05-07,India,Pro,Organic,Mobile
+U01700,2026-12-13,Germany,Free,Organic,Mobile
+U01701,2026-04-03,Singapore,Free,Organic,Mobile
+U01702,2026-03-02,United Kingdom,Free,Referral,Desktop
+U01703,2026-09-02,United States,Enterprise,Organic,Desktop
+U01704,2026-03-10,United Kingdom,Free,Organic,Mobile
+U01705,2026-11-28,United States,Free,Referral,Desktop
+U01706,2026-11-06,United States,Free,Referral,Desktop
+U01707,2026-12-21,United States,Free,Organic,Tablet
+U01708,2026-11-26,United Kingdom,Free,Organic,Desktop
+U01709,2026-03-26,United States,Free,Organic,Mobile
+U01710,2026-03-14,United States,Free,Organic,Mobile
+U01711,2026-05-01,Germany,Free,Paid,Mobile
+U01712,2026-06-16,United States,Pro,Organic,Desktop
+U01713,2026-11-14,India,Free,Paid,Desktop
+U01714,2026-09-21,Australia,Free,Paid,Desktop
+U01715,2026-08-19,India,Free,Organic,Mobile
+U01716,2026-11-13,United States,Pro,Organic,Desktop
+U01717,2026-08-20,United States,Pro,Organic,Desktop
+U01718,2026-05-14,India,Pro,Organic,Mobile
+U01719,2026-05-27,India,Free,Referral,Desktop
+U01720,2026-07-04,United States,Free,Organic,Desktop
+U01721,2026-01-28,United Kingdom,Free,Paid,Desktop
+U01722,2026-09-24,India,Free,Referral,Desktop
+U01723,2026-08-22,United States,Free,Paid,Desktop
+U01724,2026-09-20,India,Free,Paid,Desktop
+U01725,2026-07-10,United States,Free,Referral,Tablet
+U01726,2026-10-09,United States,Free,Social,Tablet
+U01727,2026-12-09,Germany,Free,Social,Mobile
+U01728,2026-07-23,United States,Free,Organic,Mobile
+U01729,2026-06-07,India,Pro,Organic,Mobile
+U01730,2026-02-03,United Kingdom,Free,Organic,Mobile
+U01731,2026-10-07,United States,Pro,Organic,Desktop
+U01732,2026-11-22,Australia,Free,Referral,Desktop
+U01733,2026-09-09,United States,Pro,Organic,Mobile
+U01734,2026-11-08,United States,Pro,Referral,Tablet
+U01735,2026-11-07,Australia,Free,Paid,Desktop
+U01736,2026-10-15,Canada,Enterprise,Organic,Desktop
+U01737,2026-06-29,Canada,Free,Referral,Desktop
+U01738,2026-02-01,United States,Free,Organic,Desktop
+U01739,2025-12-28,United States,Pro,Paid,Mobile
+U01740,2026-03-11,India,Free,Referral,Desktop
+U01741,2026-06-02,United States,Free,Organic,Tablet
+U01742,2026-09-25,United States,Free,Paid,Mobile
+U01743,2026-06-11,Germany,Free,Organic,Desktop
+U01744,2026-01-04,United States,Free,Paid,Mobile
+U01745,2026-03-13,United States,Free,Referral,Mobile
+U01746,2026-12-20,United States,Free,Referral,Desktop
+U01747,2026-12-23,United Kingdom,Free,Paid,Desktop
+U01748,2026-05-14,India,Free,Social,Mobile
+U01749,2026-10-17,Australia,Free,Paid,Desktop
+U01750,2026-09-16,United States,Pro,Referral,Desktop
+U01751,2026-12-02,United States,Free,Paid,Desktop
+U01752,2026-11-16,India,Free,Referral,Desktop
+U01753,2026-08-14,United Kingdom,Pro,Paid,Mobile
+U01754,2026-05-20,India,Pro,Paid,Desktop
+U01755,2026-08-13,Australia,Free,Organic,Mobile
+U01756,2026-04-22,India,Free,Organic,Desktop
+U01757,2026-05-03,United Kingdom,Pro,Organic,Mobile
+U01758,2026-08-06,Singapore,Pro,Organic,Desktop
+U01759,2026-07-24,United States,Free,Organic,Tablet
+U01760,2026-07-27,Singapore,Free,Organic,Mobile
+U01761,2026-05-16,India,Free,Referral,Desktop
+U01762,2026-05-25,India,Free,Organic,Mobile
+U01763,2025-12-30,Australia,Pro,Organic,Desktop
+U01764,2026-08-04,India,Pro,Paid,Mobile
+U01765,2026-07-25,United Kingdom,Free,Organic,Mobile
+U01766,2026-12-04,United States,Free,Referral,Desktop
+U01767,2026-06-29,India,Pro,Paid,Desktop
+U01768,2026-06-16,India,Free,Social,Desktop
+U01769,2026-01-20,United States,Pro,Referral,Mobile
+U01770,2026-03-09,Canada,Free,Organic,Mobile
+U01771,2026-04-29,India,Free,Organic,Desktop
+U01772,2026-05-14,United Kingdom,Free,Social,Desktop
+U01773,2026-05-08,United States,Free,Paid,Desktop
+U01774,2026-05-20,United Kingdom,Enterprise,Paid,Desktop
+U01775,2026-10-04,United States,Free,Paid,Desktop
+U01776,2026-02-12,United States,Free,Organic,Desktop
+U01777,2026-04-27,United Kingdom,Free,Referral,Mobile
+U01778,2026-02-24,United States,Free,Paid,Desktop
+U01779,2026-04-18,United States,Free,Social,Mobile
+U01780,2026-09-03,India,Pro,Organic,Desktop
+U01781,2026-01-13,United States,Free,Referral,Desktop
+U01782,2026-04-30,Singapore,Free,Organic,Mobile
+U01783,2026-01-04,Australia,Free,Social,Desktop
+U01784,2026-12-11,India,Free,Organic,Desktop
+U01785,2026-09-19,Singapore,Pro,Paid,Tablet
+U01786,2026-03-26,Australia,Free,Organic,Mobile
+U01787,2026-03-09,United States,Free,Referral,Mobile
+U01788,2026-02-01,Canada,Pro,Paid,Desktop
+U01789,2026-06-18,United States,Pro,Organic,Desktop
+U01790,2026-09-28,Canada,Pro,Paid,Desktop
+U01791,2026-07-28,India,Free,Social,Tablet
+U01792,2026-11-14,United States,Free,Social,Mobile
+U01793,2026-05-01,United States,Pro,Organic,Desktop
+U01794,2026-04-07,Singapore,Free,Paid,Tablet
+U01795,2026-06-19,United States,Free,Referral,Desktop
+U01796,2026-03-10,United States,Free,Referral,Desktop
+U01797,2026-12-19,United States,Pro,Referral,Desktop
+U01798,2026-03-04,India,Free,Referral,Desktop
+U01799,2026-06-20,Australia,Free,Organic,Tablet
+U01800,2026-07-06,Germany,Free,Referral,Mobile
+U01801,2026-01-16,United Kingdom,Free,Organic,Desktop
+U01802,2026-06-16,United States,Pro,Organic,Desktop
+U01803,2026-06-11,United States,Free,Organic,Desktop
+U01804,2026-03-31,United Kingdom,Free,Organic,Desktop
+U01805,2026-02-11,Germany,Pro,Paid,Desktop
+U01806,2026-01-12,Canada,Pro,Referral,Desktop
+U01807,2025-12-30,United Kingdom,Free,Organic,Desktop
+U01808,2026-06-21,India,Enterprise,Paid,Desktop
+U01809,2026-01-28,United Kingdom,Free,Social,Desktop
+U01810,2026-12-13,India,Pro,Social,Tablet
+U01811,2026-03-26,India,Free,Paid,Desktop
+U01812,2026-08-22,Canada,Free,Social,Desktop
+U01813,2026-08-30,India,Free,Referral,Desktop
+U01814,2026-06-26,Singapore,Free,Social,Mobile
+U01815,2026-11-15,United Kingdom,Free,Social,Desktop
+U01816,2026-02-05,United States,Free,Organic,Desktop
+U01817,2026-03-22,United States,Free,Social,Mobile
+U01818,2026-03-29,India,Free,Paid,Mobile
+U01819,2026-02-14,India,Free,Paid,Desktop
+U01820,2026-04-13,India,Enterprise,Social,Desktop
+U01821,2026-04-20,Canada,Pro,Organic,Tablet
+U01822,2026-10-02,United States,Enterprise,Referral,Desktop
+U01823,2026-04-16,India,Free,Referral,Desktop
+U01824,2026-11-12,Canada,Free,Paid,Desktop
+U01825,2026-10-05,United Kingdom,Free,Social,Desktop
+U01826,2026-11-22,United Kingdom,Free,Social,Mobile
+U01827,2026-02-03,United States,Free,Paid,Mobile
+U01828,2026-12-22,United Kingdom,Pro,Social,Desktop
+U01829,2026-08-08,Germany,Free,Organic,Mobile
+U01830,2026-12-21,Australia,Pro,Social,Desktop
+U01831,2026-05-05,India,Free,Organic,Mobile
+U01832,2026-12-10,United States,Free,Referral,Desktop
+U01833,2026-07-30,Canada,Free,Organic,Desktop
+U01834,2026-01-22,Canada,Enterprise,Referral,Mobile
+U01835,2026-05-26,United States,Free,Organic,Desktop
+U01836,2026-02-15,Germany,Free,Organic,Desktop
+U01837,2026-12-06,United States,Free,Referral,Desktop
+U01838,2026-04-17,United States,Free,Paid,Mobile
+U01839,2026-03-18,United States,Enterprise,Organic,Desktop
+U01840,2026-07-17,United States,Pro,Paid,Mobile
+U01841,2026-05-31,Australia,Pro,Organic,Mobile
+U01842,2026-01-31,United Kingdom,Enterprise,Organic,Mobile
+U01843,2026-10-21,United States,Pro,Organic,Desktop
+U01844,2026-11-01,United Kingdom,Free,Referral,Mobile
+U01845,2026-09-24,United Kingdom,Free,Paid,Desktop
+U01846,2026-08-09,United States,Free,Referral,Mobile
+U01847,2026-05-23,United States,Free,Paid,Mobile
+U01848,2026-07-13,India,Free,Referral,Desktop
+U01849,2026-07-05,United States,Free,Paid,Mobile
+U01850,2026-02-25,Germany,Enterprise,Social,Desktop
+U01851,2026-01-25,United States,Enterprise,Organic,Desktop
+U01852,2026-03-29,Canada,Free,Organic,Desktop
+U01853,2026-06-11,Germany,Pro,Organic,Mobile
+U01854,2026-02-23,United States,Free,Referral,Mobile
+U01855,2026-02-04,United States,Free,Referral,Mobile
+U01856,2026-11-03,Singapore,Free,Organic,Desktop
+U01857,2026-05-13,United Kingdom,Free,Social,Mobile
+U01858,2026-07-28,India,Free,Social,Mobile
+U01859,2026-07-06,United States,Free,Organic,Mobile
+U01860,2026-09-22,United States,Free,Organic,Desktop
+U01861,2026-09-23,India,Free,Organic,Desktop
+U01862,2026-04-14,Australia,Pro,Organic,Mobile
+U01863,2026-11-02,United States,Free,Social,Desktop
+U01864,2026-05-11,Germany,Free,Referral,Desktop
+U01865,2026-10-28,India,Free,Organic,Desktop
+U01866,2026-05-24,United States,Free,Referral,Desktop
+U01867,2026-02-05,United States,Free,Organic,Desktop
+U01868,2026-10-01,United States,Free,Referral,Desktop
+U01869,2026-01-07,United Kingdom,Free,Referral,Mobile
+U01870,2026-10-05,India,Free,Referral,Tablet
+U01871,2026-01-11,United Kingdom,Pro,Referral,Desktop
+U01872,2026-03-12,United States,Free,Social,Desktop
+U01873,2026-08-04,Canada,Free,Organic,Mobile
+U01874,2026-12-06,India,Free,Paid,Desktop
+U01875,2026-05-25,India,Free,Organic,Tablet
+U01876,2026-02-09,India,Free,Organic,Desktop
+U01877,2026-03-22,United States,Free,Social,Desktop
+U01878,2026-11-19,Canada,Free,Paid,Desktop
+U01879,2026-09-18,United Kingdom,Pro,Organic,Desktop
+U01880,2026-02-01,United Kingdom,Free,Referral,Mobile
+U01881,2026-05-16,United States,Free,Paid,Desktop
+U01882,2026-04-02,India,Pro,Social,Mobile
+U01883,2026-03-02,India,Free,Referral,Mobile
+U01884,2026-11-01,United States,Pro,Organic,Mobile
+U01885,2026-08-10,Australia,Enterprise,Referral,Mobile
+U01886,2026-03-02,Australia,Enterprise,Organic,Desktop
+U01887,2026-08-22,United States,Free,Organic,Desktop
+U01888,2026-05-27,Canada,Free,Referral,Mobile
+U01889,2026-01-18,United Kingdom,Free,Paid,Desktop
+U01890,2026-06-09,Singapore,Free,Organic,Desktop
+U01891,2026-03-04,United States,Free,Paid,Desktop
+U01892,2026-03-26,United States,Free,Paid,Desktop
+U01893,2026-11-13,United Kingdom,Free,Paid,Mobile
+U01894,2026-09-12,United States,Free,Organic,Desktop
+U01895,2026-02-14,Canada,Free,Organic,Mobile
+U01896,2026-11-03,India,Free,Organic,Tablet
+U01897,2026-07-25,United States,Pro,Organic,Desktop
+U01898,2026-11-12,India,Free,Organic,Mobile
+U01899,2026-09-26,Australia,Free,Organic,Desktop
+U01900,2026-04-30,Germany,Enterprise,Organic,Desktop
+U01901,2026-07-10,India,Free,Organic,Desktop
+U01902,2026-07-09,United States,Free,Social,Desktop
+U01903,2026-09-16,United States,Pro,Paid,Desktop
+U01904,2026-03-27,Australia,Free,Organic,Desktop
+U01905,2026-04-27,Canada,Free,Social,Desktop
+U01906,2026-03-26,India,Pro,Organic,Desktop
+U01907,2026-04-14,Australia,Pro,Referral,Mobile
+U01908,2026-02-24,United States,Pro,Paid,Desktop
+U01909,2026-01-09,Canada,Enterprise,Referral,Mobile
+U01910,2026-12-06,United States,Free,Organic,Tablet
+U01911,2026-01-23,United States,Pro,Organic,Mobile
+U01912,2026-11-17,United Kingdom,Free,Referral,Desktop
+U01913,2025-12-28,United Kingdom,Pro,Referral,Mobile
+U01914,2026-10-07,Singapore,Pro,Referral,Mobile
+U01915,2026-04-26,United States,Pro,Referral,Tablet
+U01916,2026-07-04,Germany,Pro,Organic,Tablet
+U01917,2026-04-09,Canada,Free,Referral,Desktop
+U01918,2026-06-24,India,Pro,Organic,Mobile
+U01919,2026-06-10,Australia,Free,Social,Mobile
+U01920,2026-07-08,United Kingdom,Free,Paid,Desktop
+U01921,2026-05-19,United Kingdom,Pro,Referral,Desktop
+U01922,2026-07-11,United States,Pro,Paid,Mobile
+U01923,2026-10-25,United States,Free,Organic,Mobile
+U01924,2026-06-04,Australia,Free,Organic,Desktop
+U01925,2026-05-08,India,Free,Referral,Desktop
+U01926,2026-02-13,United States,Free,Referral,Desktop
+U01927,2026-05-07,United States,Free,Paid,Desktop
+U01928,2026-02-10,India,Pro,Social,Mobile
+U01929,2026-03-03,Canada,Free,Organic,Mobile
+U01930,2026-12-10,United States,Enterprise,Organic,Desktop
+U01931,2026-01-28,Germany,Free,Referral,Desktop
+U01932,2026-06-21,India,Pro,Organic,Mobile
+U01933,2026-10-28,Germany,Free,Organic,Mobile
+U01934,2026-12-10,United States,Pro,Social,Desktop
+U01935,2026-02-18,India,Free,Paid,Desktop
+U01936,2026-02-24,United States,Pro,Social,Desktop
+U01937,2026-05-12,United Kingdom,Pro,Organic,Mobile
+U01938,2026-07-17,Canada,Free,Organic,Mobile
+U01939,2026-12-13,India,Free,Referral,Desktop
+U01940,2026-03-13,United States,Free,Social,Mobile
+U01941,2026-02-25,Australia,Pro,Organic,Mobile
+U01942,2026-03-29,United States,Free,Organic,Tablet
+U01943,2026-11-12,India,Free,Organic,Desktop
+U01944,2026-01-06,Singapore,Free,Paid,Desktop
+U01945,2026-05-15,India,Free,Paid,Tablet
+U01946,2026-02-08,Germany,Pro,Paid,Tablet
+U01947,2026-02-22,India,Pro,Organic,Tablet
+U01948,2026-11-27,Germany,Pro,Paid,Mobile
+U01949,2025-12-27,India,Pro,Referral,Desktop
+U01950,2026-04-23,Canada,Pro,Organic,Desktop
+U01951,2026-11-27,United States,Free,Organic,Desktop
+U01952,2026-08-06,Canada,Enterprise,Referral,Tablet
+U01953,2026-01-22,United States,Free,Organic,Desktop
+U01954,2026-06-15,Singapore,Free,Social,Mobile
+U01955,2026-12-17,United States,Pro,Referral,Tablet
+U01956,2026-05-22,United States,Free,Organic,Tablet
+U01957,2026-07-08,Australia,Free,Paid,Tablet
+U01958,2026-07-09,United States,Free,Paid,Desktop
+U01959,2026-08-25,United Kingdom,Free,Organic,Desktop
+U01960,2026-03-05,Canada,Pro,Referral,Tablet
+U01961,2026-10-30,United States,Free,Organic,Desktop
+U01962,2026-12-23,United States,Free,Organic,Desktop
+U01963,2026-02-17,India,Free,Paid,Tablet
+U01964,2026-10-22,United States,Free,Referral,Mobile
+U01965,2026-10-21,United States,Free,Organic,Desktop
+U01966,2026-09-24,United States,Free,Organic,Desktop
+U01967,2026-05-11,United Kingdom,Free,Referral,Desktop
+U01968,2026-06-16,United States,Free,Organic,Tablet
+U01969,2026-10-30,United States,Free,Social,Mobile
+U01970,2026-02-20,India,Free,Referral,Desktop
+U01971,2026-10-26,India,Pro,Social,Desktop
+U01972,2026-11-28,United States,Free,Organic,Mobile
+U01973,2026-09-02,United States,Free,Paid,Mobile
+U01974,2026-04-30,Australia,Enterprise,Organic,Desktop
+U01975,2026-07-19,India,Free,Organic,Mobile
+U01976,2026-01-14,United Kingdom,Free,Organic,Desktop
+U01977,2026-12-03,United Kingdom,Pro,Organic,Desktop
+U01978,2026-05-01,United States,Free,Social,Desktop
+U01979,2026-01-16,Germany,Pro,Paid,Desktop
+U01980,2026-10-13,Australia,Pro,Referral,Desktop
+U01981,2026-08-24,Australia,Enterprise,Referral,Desktop
+U01982,2026-08-11,United States,Enterprise,Referral,Desktop
+U01983,2026-01-15,United States,Free,Referral,Desktop
+U01984,2026-09-27,United States,Pro,Paid,Desktop
+U01985,2026-08-17,United States,Free,Referral,Mobile
+U01986,2026-10-13,United States,Free,Paid,Desktop
+U01987,2026-10-25,India,Free,Organic,Desktop
+U01988,2026-03-14,United States,Free,Social,Tablet
+U01989,2026-03-14,Australia,Free,Organic,Desktop
+U01990,2026-11-30,United States,Free,Organic,Mobile
+U01991,2026-07-09,United States,Free,Social,Mobile
+U01992,2026-06-05,Australia,Free,Organic,Mobile
+U01993,2026-04-11,Canada,Pro,Organic,Desktop
+U01994,2026-08-17,United Kingdom,Free,Organic,Desktop
+U01995,2026-09-28,India,Pro,Referral,Mobile
+U01996,2025-12-27,United States,Pro,Social,Mobile
+U01997,2026-07-17,United States,Pro,Paid,Desktop
+U01998,2026-12-25,India,Free,Referral,Mobile
+U01999,2026-04-08,United Kingdom,Pro,Social,Desktop
+U02000,2026-04-08,India,Pro,Referral,Mobile
