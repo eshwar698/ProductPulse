@@ -6,6 +6,39 @@ ProductPulse is a product analytics platform designed to transform user activity
 
 The platform combines deterministic analytics and rule-based intelligence with optional local AI-powered explanations, helping product teams understand how users interact with a product and identify areas that may require attention.
 
+
+## Application Screenshots
+
+### Product Overview
+Monitor product health, engagement trends, active users and retention.
+
+![ProductPulse Overview](assets/screenshots/overview.webp)
+
+### User Behaviour
+Explore user engagement, activity distributions and user segments.
+
+![User Behaviour](assets/screenshots/user-behaviour.webp)
+
+### Feature Performance
+Compare feature adoption rates and usage volume.
+
+![Feature Performance](assets/screenshots/feature-performance.webp)
+
+### Product Insights
+Review automatically detected product signals and their supporting evidence.
+
+![Product Insights](assets/screenshots/insights.webp)
+
+### Product Recommendations
+Explore prioritised, evidence-linked actions for product improvement.
+
+![Product Recommendations](assets/screenshots/recommendations.webp)
+
+### Data Workspace
+Upload, validate, inspect and search product datasets.
+
+![Data Workspace](assets/screenshots/data-workspace.webp)
+
 ## Key Features
 
 ### Product Overview
